@@ -1,0 +1,72 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "62a1c3326b774744",
+  "text": "ふるさとへ帰った浦島は、おばあさんから、浦島太郎は三百年も前の人だときかされました。",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "29b61852a1b953bc",
+  "text": "浦島はびっくりしてしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "2fc09839286ca7a0",
+  "text": "「はて、三百年、おかしなこともあるものだ。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "a6a704329f477781",
+  "text": "たった三年りゅう宮にいたつもりなのに、それが三百年とは。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "74b323d2488c30c4",
+  "text": "するとりゅう宮の三年は、人間の三百年にあたるのかしらん。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "29a31e4aec5b9070",
+  "text": "こうおもうと、浦島はきゅうにかなしくなって、さびしくなって、目の前がくらくなりました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "d5f9240c4efc8422",
+  "text": "いまさらりゅう宮がこいしくてたまらなくなりました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "a2bd876991162384",
+  "text": "しおしおとまた浜べへ出てみましたが、海の水はまんまんとたたえていて、どこがはてともしれません。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "5baace541a546e6b",
+  "text": "もうかめも出てきませんから、どうしてりゅう宮へわたろう手だてもありませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "96297926cf0813be",
+  "text": "そのとき、浦島はふと、かかえていたたまてばこに気がつきました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}

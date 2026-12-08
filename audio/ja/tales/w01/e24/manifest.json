@@ -215,5 +215,166 @@
   "text": "ではいたし方ございません、行っていらっしゃいまし」",
   "voice": "Sulafat",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "7f7cebcaa4ae8c34",
+  "text": "と、かめはいって、また水のなかにもぐって行きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "63697c3c304b690c",
+  "text": "浦島はしばらく、かめの行くえを見送っていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "babf10bc3c68d1e1",
+  "text": "はじめてだったものですから、よくわかりませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "296d21461f8d6442",
+  "text": "ここで写真をとってはいけません。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "71da546438f960fe",
+  "text": "この水を飲んではいけません。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:拝見する": {
+  "file": "v-7a194b5a3cd1.mp3",
+  "hash": "afab5698c96b79d1",
+  "text": "はいけんする",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:引き止める": {
+  "file": "v-ef4d34cef3e7.mp3",
+  "hash": "a36e6b7e48ffbb0b",
+  "text": "ひきとめる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:宝": {
+  "file": "v-39734ab5df4a.mp3",
+  "hash": "7148655ce4d78f26",
+  "text": "たから",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:玉手箱": {
+  "file": "v-f34926771b7c.mp3",
+  "hash": "0ab1b10b71cfc68c",
+  "text": "たまてばこ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:決して": {
+  "file": "v-79036ba8bb7a.mp3",
+  "hash": "9a9cf41475ca10ec",
+  "text": "けっして",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:念を押す": {
+  "file": "v-2a077e082f6b.mp3",
+  "hash": "1e45b72ee4b4cb20",
+  "text": "ねんをおす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:見送る": {
+  "file": "v-c46039383e21.mp3",
+  "hash": "d2c234e3145a1d2c",
+  "text": "みおくる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:胸がいっぱい": {
+  "file": "v-dfa445536761.mp3",
+  "hash": "d7a326698989f2b8",
+  "text": "むねがいっぱい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:潜る": {
+  "file": "v-3301bd6fad02.mp3",
+  "hash": "cf8d6f7176ca9fec",
+  "text": "もぐる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:行方": {
+  "file": "v-28d4241ad469.mp3",
+  "hash": "e669a478fe0bf1e3",
+  "text": "ゆくえ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:月日": {
+  "file": "v-bc298c6ae427.mp3",
+  "hash": "aec44eb1c0b774a6",
+  "text": "つきひ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:ふるさと": {
+  "file": "v-63a7e7986cd4.mp3",
+  "hash": "3e0f8cd3b33fe4da",
+  "text": "ふるさと",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:まざまざと": {
+  "file": "v-ee90b30cafb8.mp3",
+  "hash": "e26f369915bffc7a",
+  "text": "まざまざと",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:居ても立ってもいられない": {
+  "file": "v-a2c28024b057.mp3",
+  "hash": "8b8e8d61fed87104",
+  "text": "いてもたってもいられない",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:ふさぎ込む": {
+  "file": "v-25d5946ecb49.mp3",
+  "hash": "453ed19d34b08056",
+  "text": "ふさぎこむ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:心配": {
+  "file": "v-c075e34140b8.mp3",
+  "hash": "ed057d95eb6d427e",
+  "text": "しんぱい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:もじもじ": {
+  "file": "v-b54840f99f65.mp3",
+  "hash": "e01c5c115bf10e26",
+  "text": "もじもじ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:がっかり": {
+  "file": "v-c5c0f17f4cbd.mp3",
+  "hash": "466ef03018771dff",
+  "text": "がっかり",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
  }
 }

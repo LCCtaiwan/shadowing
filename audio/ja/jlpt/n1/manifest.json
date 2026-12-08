@@ -187,5 +187,61 @@
   "text": "こうご",
   "voice": "Schedar",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:甲": {
+  "file": "v-e2984fff79f5.mp3",
+  "hash": "2a398d361486a8ae",
+  "text": "こう",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:好意": {
+  "file": "v-7fb0242a9712.mp3",
+  "hash": "25a998a5e411e299",
+  "text": "こうい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:行為": {
+  "file": "v-4d0c3b4cc84c.mp3",
+  "hash": "25a998a5e411e299",
+  "text": "こうい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:合意": {
+  "file": "v-744c979b7fc0.mp3",
+  "hash": "69f8b2a85c8d7d63",
+  "text": "ごうい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:工学": {
+  "file": "v-54bb946d9e93.mp3",
+  "hash": "bd3784e11b75fed6",
+  "text": "こうがく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:煌々と": {
+  "file": "v-7c7563518fb7.mp3",
+  "hash": "d5513daeadc3c67c",
+  "text": "こうこうと",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:考古学": {
+  "file": "v-29ba7bf8750a.mp3",
+  "hash": "3f7931a13b86cdc4",
+  "text": "こうこがく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:工作": {
+  "file": "v-b3cc611c0fc8.mp3",
+  "hash": "f4a4a5a71b4e61db",
+  "text": "こうさく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
  }
 }

@@ -1,0 +1,380 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "531d36403cff49d9",
+  "text": "浦島は乙姫さまからたまてばこをもらって、かめの背中にのってふるさとの浜べへ帰ってきました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "2f816b9b4b5f5ee4",
+  "text": "「おかしなこともあるものだ。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "6955ca38258e5e4d",
+  "text": "たった三年のあいだに、みんなどこかへ行ってしまうはずはない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "a4e4c9dc8b7d5cf4",
+  "text": "まあ、なんでも早くうちへ行ってみよう」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "12bea16b82eccec1",
+  "text": "浦島は海ばたに立ったまま、しばらくそこらを見まわしました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "33ce3854b5e4907a",
+  "text": "春の日がぽかぽかあたって、いちめんにかすんだ海の上に、どこからともなく、にぎやかな舟うたがきこえました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "6d48fc13d891f67b",
+  "text": "それは夢のなかで見たふるさとの浜べの景色とちっともちがったところはありませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "037a9238d602432a",
+  "text": "けれどよく見ると、そこらの様子がなんとなくかわっていて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "f5de5fbf32feeba3",
+  "text": "あう人もあう人も、いっこうに見知らない顔ばかりで、むこうでもみょうな顔をして、じろじろ見ながら、ことばもかけずにすまして行ってしまいます。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "f01a087f2523b88c",
+  "text": "こうひとりごとをいいながら、浦島はじぶんの家の方角へあるき出しました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "53c0b8f9db383433",
+  "text": "ところが、そことおもうあたりには草やあしがぼうぼうとしげって、家なぞはかげもかたちもありません。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "ecd50bb807f9e83f",
+  "text": "むかし家の立っていたらしいあとさえものこってはいませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "6effedf29cdddc86",
+  "text": "いったい、おとうさんやおかあさんはどうなったのでしょうか。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "2d02d325c11dd2fd",
+  "text": "浦島は、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "09df07d062da056a",
+  "text": "「もしもし、おばあさん、浦島太郎のうちはどこでしょう」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "c5abf75b6ac02da1",
+  "text": "と、声をかけますと、おばあさんはけげんそうに、しょぼしょぼした目で、浦島の顔をながめながら、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "6fe44a167c7f5873",
+  "text": "「へえ、浦島太郎。そんな人はきいたことがありませんよ」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "80fa817ea001f5c6",
+  "text": "といいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "3438acd230f2c764",
+  "text": "浦島はやっきとなって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "ad61b6962f11f01f",
+  "text": "「ふしぎだ。ふしぎだ」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-09": {
+  "file": "s3-09.mp3",
+  "hash": "80fa817ea001f5c6",
+  "text": "といいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-10": {
+  "file": "s3-10.mp3",
+  "hash": "85295ba9a2ee204b",
+  "text": "そういわれて、おばあさんは、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-08": {
+  "file": "s3-08.mp3",
+  "hash": "08511fbb61eb3786",
+  "text": "「そんなはずはありません。たしかにこのへんに住んでいたのです」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "71c7839e22e2b1db",
+  "text": "とくり返しながら、きつねにつままれたような、きょとんとした顔をしていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "34c72639c2173359",
+  "text": "するとそこへ、よぼよぼのおばあさんがひとり、つえにすがってやってきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "5989066416d4f25f",
+  "text": "浦島はさっそく、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-17": {
+  "file": "s3-17.mp3",
+  "hash": "78e472d7503f670a",
+  "text": "こういって、また腰をかがめて、よぼよぼあるいて行ってしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "261f0b1655231e8b",
+  "text": "あの人がうそをつくはずはない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "23ddd5cf3dd11c16",
+  "text": "けさ出した手紙が、もう着いているはずはない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "ba1daa102e697f04",
+  "text": "時間がたつのは早いものだ。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "f1041462cbc81dfc",
+  "text": "人の心はわからないものだ。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:見回す": {
+  "file": "v-2dcebc2af62b.mp3",
+  "hash": "9c1772e46cc44c91",
+  "text": "みまわす",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:景色": {
+  "file": "v-741bf1e485a3.mp3",
+  "hash": "852eab545a3b37ed",
+  "text": "けしき",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:見知る": {
+  "file": "v-1395bbad2a59.mp3",
+  "hash": "ab1768d72377512f",
+  "text": "みしる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:妙": {
+  "file": "v-5bf526c3021e.mp3",
+  "hash": "fefa0c33371fb37d",
+  "text": "みょう",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:じろじろ": {
+  "file": "v-c836d1f40c2e.mp3",
+  "hash": "691bc21a2dc2f5bf",
+  "text": "じろじろ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:独り言": {
+  "file": "v-4518df20b45d.mp3",
+  "hash": "6fdce133126ead46",
+  "text": "ひとりごと",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:方角": {
+  "file": "v-f47020a2dc3a.mp3",
+  "hash": "6a1b8b71ff1c8176",
+  "text": "ほうがく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:茂る": {
+  "file": "v-b9064cbec2c6.mp3",
+  "hash": "a793997558a6bc25",
+  "text": "しげる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:かがめる": {
+  "file": "v-e1458c893dc6.mp3",
+  "hash": "b3ebc52ae995e781",
+  "text": "かがめる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:影も形もない": {
+  "file": "v-1a76b237fa08.mp3",
+  "hash": "ca7aedd9cc5514b4",
+  "text": "かげもかたちもない",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:狐につままれる": {
+  "file": "v-dd1bed97d256.mp3",
+  "hash": "cbf32813b90d80d6",
+  "text": "きつねにつままれる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:よぼよぼ": {
+  "file": "v-c8436eb4f618.mp3",
+  "hash": "4ef8f0295503fb9a",
+  "text": "よぼよぼ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:杖": {
+  "file": "v-00961d3fea5f.mp3",
+  "hash": "fca0ecb5541aaafb",
+  "text": "つえ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:すがる": {
+  "file": "v-59e73f958f22.mp3",
+  "hash": "54ad5f272edb06b0",
+  "text": "すがる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:怪訝": {
+  "file": "v-a97227cd45f7.mp3",
+  "hash": "6070a1d3611c0aad",
+  "text": "けげん",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:躍起となる": {
+  "file": "v-24357294b98f.mp3",
+  "hash": "d7e69c5453cb0538",
+  "text": "やっきとなる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:首をかしげる": {
+  "file": "v-33f2ed71535c.mp3",
+  "hash": "fed42e04872697b1",
+  "text": "くびをかしげる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-11": {
+  "file": "s3-11.mp3",
+  "hash": "74db809ffec6955d",
+  "text": "「はてね」と、首をかしげながら、つえでせいのびしてしばらくかんがえこんでいましたが、やがてぽんとひざをたたいて、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-12": {
+  "file": "s3-12.mp3",
+  "hash": "beadf35a169d8a99",
+  "text": "「ああ、そうそう、浦島太郎さんというと、あれはもう三百年も前の人ですよ。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-13": {
+  "file": "s3-13.mp3",
+  "hash": "1abc7207049d6183",
+  "text": "なんでも、わたしが子どものじぶんきいた話に、むかし、むかし、この水の江の浜に、浦島太郎という人があって、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-14": {
+  "file": "s3-14.mp3",
+  "hash": "ab610c9edc87218d",
+  "text": "ある日、舟にのってつりに出たまま、帰ってこなくなりました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-15": {
+  "file": "s3-15.mp3",
+  "hash": "999d9b5bcbd18759",
+  "text": "たぶんりゅう宮へでもいったのだろうということです。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-16": {
+  "file": "s3-16.mp3",
+  "hash": "00500e64c2f47498",
+  "text": "なにしろ大昔の話だからね」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}
