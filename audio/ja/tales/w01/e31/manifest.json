@@ -1,0 +1,317 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "8412c5c920607a35",
+  "text": "むかし、せっつのくにのなにわという所に、夫婦の者が住んでおりました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "49b11ca84091a852",
+  "text": "むかし、せっつのくにのなにわという所に、夫婦の者が住んでおりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "1d9eeaee5b9a165d",
+  "text": "子供が一人も無いものですから、住吉の明神さまに、おまいりをしては、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "af98511baf898e7e",
+  "text": "「どうぞ子供を一人おさずけ下さいまし。それは指ほどの小さな子でもよろしゅうございますから。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "d9572d773be3ee57",
+  "text": "と一生懸命にお願い申しました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "2fbde2c095503635",
+  "text": "すると間もなく、お上さんは身持ちになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "137e0d1f601713b4",
+  "text": "と夫婦はよろこんで、子供の生まれる日を、今日か明日かと待ちかまえていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "6ad7453eaa5f6d27",
+  "text": "やがてお上さんは小さな男の赤ちゃんを生みました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "565317c8ddf29423",
+  "text": "ところがそれがまた小さいといって、ほんとうに指ほどの大きさしかありませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-11": {
+  "file": "s1-11.mp3",
+  "hash": "e0205bae3a737cf8",
+  "text": "と夫婦は笑いながら、この子供をだいじにして育てました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "8efad4f15b1de840",
+  "text": "ところがこの子は、いつまでたってもやはり指だけより大きくはなりませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "1f9552e49f3bf40f",
+  "text": "夫婦もあきらめて、その子にいっすんぼうしと名前をつけました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "6b3066e81c95b38f",
+  "text": "いっすんぼうしは五つになっても、やはりせいがのびません。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "8c26572a70efe82c",
+  "text": "七つになっても、同じことでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "181becc2757aa8b2",
+  "text": "とおを越しても、やはりいっすんぼうしでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "9d8e2e5d33a3d86f",
+  "text": "いっすんぼうしが往来を歩いていると、近所の子供たちが集まってきて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "32bc97dd159de028",
+  "text": "「わたしどものお願いがかなったのだ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "166065dbafc2a9e3",
+  "text": "「つまんでかみつぶしてやろうか。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "388d2a5f761a3c24",
+  "text": "「ちびやい。ちびやい。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-11": {
+  "file": "s2-11.mp3",
+  "hash": "9428d553fdd36c7a",
+  "text": "と口々にいって、からかいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-12": {
+  "file": "s2-12.mp3",
+  "hash": "249885c280258b84",
+  "text": "いっすんぼうしはだまって、にこにこしていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "19782f45b4dd1d08",
+  "text": "道が込んでいたものですから、遅れてしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "513679303d366a34",
+  "text": "「ふみ殺されるなよ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "24f4e2ed92504f41",
+  "text": "初めて来たものですから、よく分かりません。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "5873b7fd853cf364",
+  "text": "財布に千円しかありません。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "b5eaebe531035a37",
+  "text": "朝はパンしか食べませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:夫婦": {
+  "file": "v-f6389e1d7c9e.mp3",
+  "hash": "0a68c99a74da12cb",
+  "text": "ふうふ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:お参り": {
+  "file": "v-1180663d15e7.mp3",
+  "hash": "ceee26f42374de1d",
+  "text": "おまいり",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:授ける": {
+  "file": "v-36f9f462a021.mp3",
+  "hash": "c7f438e5a6ba69c3",
+  "text": "さずける",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:一生懸命": {
+  "file": "v-1e1d6970b894.mp3",
+  "hash": "507623ff3753056f",
+  "text": "いっしょうけんめい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:間もなく": {
+  "file": "v-a7a57ce84c42.mp3",
+  "hash": "54f56d927761a004",
+  "text": "まもなく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:身持ち": {
+  "file": "v-42b994a69c9b.mp3",
+  "hash": "7f71666f10c4c597",
+  "text": "みもち",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:かなう": {
+  "file": "v-a3c77329a4cf.mp3",
+  "hash": "a70f0bf10e143697",
+  "text": "かなう",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:生まれる": {
+  "file": "v-c4814567fd89.mp3",
+  "hash": "a6f9bcf2c5a5f20f",
+  "text": "うまれる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:からかう": {
+  "file": "v-7145e00bec53.mp3",
+  "hash": "aaecc67a91469e03",
+  "text": "からかう",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:待ちかまえる": {
+  "file": "v-8ddef257ed07.mp3",
+  "hash": "24fe8df6a5ee3eb9",
+  "text": "まちかまえる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:赤ちゃん": {
+  "file": "v-57fc7d197092.mp3",
+  "hash": "e713f3fe7faf3c59",
+  "text": "あかちゃん",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:指": {
+  "file": "v-0e1cd47fe4b1.mp3",
+  "hash": "cf36ae992b4804f3",
+  "text": "ゆび",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:育てる": {
+  "file": "v-a74784275bd3.mp3",
+  "hash": "e5acaa66e3d0af70",
+  "text": "そだてる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:あきらめる": {
+  "file": "v-b5295ad607d4.mp3",
+  "hash": "0abe14fcf77ebb4b",
+  "text": "あきらめる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:背": {
+  "file": "v-0c0076a612a0.mp3",
+  "hash": "b12a7abc35afa1e2",
+  "text": "せい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:往来": {
+  "file": "v-135012891ddb.mp3",
+  "hash": "e2a902fae8189fbb",
+  "text": "おうらい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:近所": {
+  "file": "v-401e239d1725.mp3",
+  "hash": "252563901db6060b",
+  "text": "きんじょ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "21d118e928af7a99",
+  "text": "「やあ、ちびが歩いている。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "927343aca353f341",
+  "text": "「指ほどの大きさの子供でも、と申し上げたら、ほんとうに指だけの子供を明神さまが下さった。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ }
+}

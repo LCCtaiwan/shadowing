@@ -68,5 +68,243 @@
   "text": "そのとき、浦島はふと、かかえていたたまてばこに気がつきました。",
   "voice": "Sulafat",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "a03f12587d486d03",
+  "text": "それでは家もなくなるはずだし、おとうさんやおかあさんがいらっしゃらないのもふしぎはない」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "55246dc94233b197",
+  "text": "「そうだ。このはこをあけてみたらば、わかるかもしれない」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "9f4cef5a9965b708",
+  "text": "「なるほど、乙姫さまが、人間のいちばんだいじなたからを入れておくとおっしゃったあれは、人間の寿命だったのだな」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "c9e5a925e9d254cf",
+  "text": "こうおもうとうれしくなって、浦島は、うっかり乙姫さまにいわれたことはわすれて、はこのふたをとりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "17de3c7ea3053e55",
+  "text": "するとむらさき色の雲が、なかからむくむく立ちのぼって、それが顔にかかったかとおもうと、すうっと消えて行ってはこのなかにはなんにものこっていませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "e1eee8e62be9be82",
+  "text": "その代り、いつのまにか顔じゅうしわになって、手も足もちぢかまって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "b39bab559256f439",
+  "text": "きれいなみぎわの水にうつった影を見ると、髪もひげも、まっしろな、かわいいおじいさんになっていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "f0010fb1fb71715d",
+  "text": "浦島はからになったはこのなかをのぞいて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "0859c5a464817eae",
+  "text": "と、ざんねんそうにつぶやきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "5a9bbdd2bdd3fee7",
+  "text": "春の海はどこまでも遠くかすんでいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "73b2e09c83efa840",
+  "text": "どこからかいい声で舟うたをうたうのが、またきこえてきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "a50c040a67f29d46",
+  "text": "浦島は、ぼんやりとむかしのことをおもい出していました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "153d3404ac81e299",
+  "text": "のどがかわいてたまらない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "007b8678d6099b9e",
+  "text": "あしたは雨がふるかもしれない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:当たる": {
+  "file": "v-4e0a0324d78a.mp3",
+  "hash": "1c83f4157e093186",
+  "text": "あたる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:恋しい": {
+  "file": "v-cdedc77be4bb.mp3",
+  "hash": "86a5d705563699e2",
+  "text": "こいしい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:たまらない": {
+  "file": "v-e7afd5f58e4a.mp3",
+  "hash": "958bcbbd9e7e53c0",
+  "text": "たまらない",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:しおしお": {
+  "file": "v-3906e0b09780.mp3",
+  "hash": "8440696501ba4207",
+  "text": "しおしお",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:湛える": {
+  "file": "v-75134492dccb.mp3",
+  "hash": "653c024b25748e8f",
+  "text": "たたえる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:手立て": {
+  "file": "v-0f2ce7c5a597.mp3",
+  "hash": "7dfaffb7eb2fad69",
+  "text": "てだて",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:気がつく": {
+  "file": "v-b2ad14e93d56.mp3",
+  "hash": "71fb722660c9bdcd",
+  "text": "きがつく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:うっかり": {
+  "file": "v-1823762a7556.mp3",
+  "hash": "795c65f9471ef34e",
+  "text": "うっかり",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:ふた": {
+  "file": "v-c1091c82d304.mp3",
+  "hash": "c7ded759ec408e91",
+  "text": "ふた",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:立ちのぼる": {
+  "file": "v-054ff0542d69.mp3",
+  "hash": "2132fd80bd9f910c",
+  "text": "たちのぼる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:消える": {
+  "file": "v-b51da5fcc280.mp3",
+  "hash": "917f1f4575bf36bc",
+  "text": "きえる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:しわ": {
+  "file": "v-eddfab2d25e3.mp3",
+  "hash": "688eea0b9477fcd1",
+  "text": "しわ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:ちぢかまる": {
+  "file": "v-51fd5af7a2ff.mp3",
+  "hash": "28affe86588c3cf7",
+  "text": "ちぢかまる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:汀": {
+  "file": "v-d35fbc36485b.mp3",
+  "hash": "7a95c72c1122c13f",
+  "text": "みぎわ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:影": {
+  "file": "v-e540fcce4b61.mp3",
+  "hash": "3615aaa3351ab5a5",
+  "text": "かげ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:寿命": {
+  "file": "v-c87462509a18.mp3",
+  "hash": "9812c076f65ff6dc",
+  "text": "じゅみょう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:つぶやく": {
+  "file": "v-ea556d47652b.mp3",
+  "hash": "f9e19c4ed29dc5a8",
+  "text": "つぶやく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:ぼんやり": {
+  "file": "v-3871c4edcbfd.mp3",
+  "hash": "f1b7e79c9e7994f6",
+  "text": "ぼんやり",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "baf6daf7e6798c35",
+  "text": "あの人は先生かもしれません。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "aaa540908e0392a3",
+  "text": "母に会いたくてたまりません。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
  }
 }

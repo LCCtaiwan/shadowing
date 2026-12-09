@@ -1,0 +1,72 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "e6860a125d6eb40e",
+  "text": "いっすんぼうしは指ほどの小さな男の子です。とおを越しても、せいがのびませんでした。",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "4ba17ec18e92444c",
+  "text": "いっすんぼうしは十六になりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "39bab2899de3e87b",
+  "text": "ある日いっすんぼうしは、おとうさんとおかあさんの前へ出て、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "989b63a5b545515b",
+  "text": "「どうかわたくしにお暇を下さい。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "7e0022643d8436d0",
+  "text": "「なぜそんなことをいうのだ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "075f59ecfa240f9b",
+  "text": "と聞きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "eda4ca9ec4f7a773",
+  "text": "いっすんぼうしはとくいらしい顔をして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "97a11154a0a43cf7",
+  "text": "「これから京都へ上ろうと思います。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "a3d4b7f5c5513665",
+  "text": "といいました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-11": {
+  "file": "s1-11.mp3",
+  "hash": "591a3002d52b6921",
+  "text": "「京都へ上ってどうするつもりだ。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}
