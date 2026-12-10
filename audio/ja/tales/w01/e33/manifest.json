@@ -1,0 +1,191 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "fef18c93995c7fc6",
+  "text": "いっすんぼうしはおわんの舟で淀川を上って、やっと京都に着きました。",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "9c94788072c4d4b2",
+  "text": "三条まで来ると、たくさんりっぱなお屋敷が立ち並んだ中に、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "4b6621b4f5f7cfc5",
+  "text": "いちばん目にたってりっぱな門構えのお屋敷がありました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "739e11c3fb9aa5e9",
+  "text": "いっすんぼうしは、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "0fb3ff7d18630f82",
+  "text": "「なんでも出世をするには、まずだれかえらい人の家来になって、それからだんだんにし上げなければならない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "ed23b6a22ecc8950",
+  "text": "これこそいちばんえらい人のお屋敷に違いない。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "41c7fc877761be7b",
+  "text": "「ごめん下さい。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "72a74a6c1852bbe8",
+  "text": "と思って、のこのこ門の中に入っていきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "fddd0b9516752084",
+  "text": "広い砂利道をさんざん歩いて、大きな玄関の前に立ちました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "66616329e85db48f",
+  "text": "なるほどここは三条のさいしょうどのといって、羽ぶりのいい大臣のお屋敷でした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "56e02dfbf373961c",
+  "text": "そのときいっすんぼうしは、ありったけの大きな声で、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "0524068926afa25a",
+  "text": "とどなりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "9bbc24b31bf87d4e",
+  "text": "でも聞こえないとみえて、だれも出てくるものがないので、こんどはいっそう大きな声を出して、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "acd76466187b1942",
+  "text": "「ごめん下さい。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "0524068926afa25a",
+  "text": "とどなりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "2d5ed99387b89827",
+  "text": "三度めにいっすんぼうしが、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "492ee741975c73dd",
+  "text": "「お前か、今呼んだのは。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "8a47502fec84f286",
+  "text": "とどなった時、ちょうどどこかへおでましになるつもりで、玄関までおいでになったさいしょうどのが、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "0ebf9795d86ba5b7",
+  "text": "その声を聞きつけて、出てごらんになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-11": {
+  "file": "s2-11.mp3",
+  "hash": "435546dbbef931f4",
+  "text": "しかしだれも玄関には居ませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-12": {
+  "file": "s2-12.mp3",
+  "hash": "cc53f46e99131711",
+  "text": "ふしぎに思ってそこらをお見回しになりますと、靴ぬぎにそろえてある足駄の陰に、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-13": {
+  "file": "s2-13.mp3",
+  "hash": "6253d38bee8b9789",
+  "text": "豆粒のような男が一人、反り身になってつっ立っていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "86cbc44b925321b7",
+  "text": "さいしょうどのはびっくりして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "6920e920c1fca276",
+  "text": "「はい、わたくしでございます。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "b65e1c2e9f02bd2d",
+  "text": "「お前は何者だ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "b77b064296f453ff",
+  "text": "「なにわからまいりましたいっすんぼうしでございます。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "0bf73d7c13a3cbd4",
+  "text": "「なるほどいっすんぼうしに違いない。それでわたしの屋敷に来たのは何の用だ。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}

@@ -68,5 +68,334 @@
   "text": "「京都へ上ってどうするつもりだ。」",
   "voice": "Sulafat",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "a3d4b7f5c5513665",
+  "text": "といいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "b11132ee7ecdc937",
+  "text": "おとうさんはびっくりして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-12": {
+  "file": "s1-12.mp3",
+  "hash": "ef0c5b65aea67a5c",
+  "text": "「京都は天子さまのいらっしゃる日本一の都ですし、おもしろいしごとがたくさんあります。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-13": {
+  "file": "s1-13.mp3",
+  "hash": "26bc3438ffee8f35",
+  "text": "わたくしはそこへ行って、運だめしをしてみようと思います。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-14": {
+  "file": "s1-14.mp3",
+  "hash": "bc4d530033b926b6",
+  "text": "そう聞くとおとうさんはうなずいて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-15": {
+  "file": "s1-15.mp3",
+  "hash": "c3bb65b21c9a8865",
+  "text": "「よしよし、それなら行っておいで。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "1b06c3ac8c1089e2",
+  "text": "「おとうさん、おかあさん、では行ってまいります。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "1e8bc53b07d99ec1",
+  "text": "といっすんぼうしがいって、舟をこぎ出しますと、おとうさんとおかあさんは、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-16": {
+  "file": "s1-16.mp3",
+  "hash": "2d19c38e08a36891",
+  "text": "と許して下さいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "c9f70f1d1c525d65",
+  "text": "いっすんぼうしは大へんよろこんで、さっそく旅の支度にかかりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "ddead369003fc8de",
+  "text": "まずおかあさんにぬいばりをいっぽん頂いて、麦わらでえとさやをこしらえて、刀にして腰にさしました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "092accb814ee3399",
+  "text": "それから新しいおわんのお舟に、新しいおはしのかいを添えて、住吉の浜から舟出をしました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "c6bdc69b69c22e74",
+  "text": "おとうさんとおかあさんは浜べまで見送りに立って下さいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "0c17ef9fc5e9a03a",
+  "text": "「どうか達者で、出世をしておくれ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "d0f9fff443d4dd2a",
+  "text": "「ええ、きっと出世をいたします。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "b9fbc8d95ea5478c",
+  "text": "と、いっすんぼうしはこたえました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "c790516beff001cb",
+  "text": "おわんの舟は毎日少しずつ淀川を上って行きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "90862fda09f41235",
+  "text": "しかし舟が小さいので、少し風が強く吹いたり、雨が降って水かさが増したりすると、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "ba1acc024b51e9ed",
+  "text": "舟はたびたびひっくり返りそうになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "37125b4b5b98d2b1",
+  "text": "そういう時には、しかたがないので、石垣の間や、橋ぐいの陰に舟を止めて休みました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "54c6751309ab10fb",
+  "text": "こんな風にして、ひとつきもかかって、やっとのことで、京都に近い鳥羽という所に着きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "7f4c9fdb3d816e04",
+  "text": "鳥羽で舟から岸に上がると、もうすぐそこは京都の町でした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-08": {
+  "file": "s3-08.mp3",
+  "hash": "33325fe4a2c211a0",
+  "text": "「なるほど京都は日本一のみやこだけあって、にぎやかなものだなあ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "161fcf4b3a3dc81e",
+  "text": "五条、四条、三条と、にぎやかな町がつづいて、ひっきりなしに馬や車がとおって、おびただしい人が出ていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-09": {
+  "file": "s3-09.mp3",
+  "hash": "170280a4ebdc61fe",
+  "text": "と、いっすんぼうしは往来の人の下駄の歯をよけて歩きながら、しきりに感心していました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "23f7a6075b591f31",
+  "text": "来年、にほんへ留学しようと思います。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "309b8d113aaeedb5",
+  "text": "今日は早く寝ようと思います。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "a3d4b7f5c5513665",
+  "text": "といいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "71f25735b95db241",
+  "text": "有名な店だけあって、とてもおいしいです。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:感心": {
+  "file": "v-6b4997d06c05.mp3",
+  "hash": "09a612c27baffa78",
+  "text": "かんしん",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "bb19004b03e1108a",
+  "text": "十年も住んでいただけあって、町のことをよく知っています。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:ぬい針": {
+  "file": "v-f941374c126b.mp3",
+  "hash": "9af17b30da4bc209",
+  "text": "ぬいばり",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:刀": {
+  "file": "v-771e1cff80a8.mp3",
+  "hash": "42954f2579efa414",
+  "text": "かたな",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:見送る": {
+  "file": "v-c46039383e21.mp3",
+  "hash": "d2c234e3145a1d2c",
+  "text": "みおくる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:達者": {
+  "file": "v-24747fd2497c.mp3",
+  "hash": "1cae7a0033f3a693",
+  "text": "たっしゃ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:出世": {
+  "file": "v-3425b6f0ac67.mp3",
+  "hash": "20d85f71fcba21f6",
+  "text": "しゅっせ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:ひっくり返る": {
+  "file": "v-e024bfee5d75.mp3",
+  "hash": "8dc111a4b87fe19f",
+  "text": "ひっくりかえる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:岸": {
+  "file": "v-9eaaf6b88347.mp3",
+  "hash": "4c5ab0befbba62d1",
+  "text": "きし",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:にぎやか": {
+  "file": "v-0e8b5394a4b2.mp3",
+  "hash": "946ecf7528300c0e",
+  "text": "にぎやか",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:暇": {
+  "file": "v-e38c495bf94c.mp3",
+  "hash": "8495f2444e2a36fb",
+  "text": "ひま",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:得意": {
+  "file": "v-3d0255944c75.mp3",
+  "hash": "d1ba2898aa2dc965",
+  "text": "とくい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:上る": {
+  "file": "v-c70486e77d13.mp3",
+  "hash": "73fbdd8717bae89b",
+  "text": "のぼる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:都": {
+  "file": "v-1e0276f864c2.mp3",
+  "hash": "9a92bde90e389807",
+  "text": "みやこ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:運だめし": {
+  "file": "v-bcbbf2bc5af3.mp3",
+  "hash": "be530369b92daf5b",
+  "text": "うんだめし",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:うなずく": {
+  "file": "v-e731d69adaca.mp3",
+  "hash": "3d4df261b6c43080",
+  "text": "うなずく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:許す": {
+  "file": "v-bf2fa01de96e.mp3",
+  "hash": "990e4fc15ffa89c1",
+  "text": "ゆるす",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:支度": {
+  "file": "v-9ef49105a1e8.mp3",
+  "hash": "8cf48514731ba6b9",
+  "text": "したく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
  }
 }
