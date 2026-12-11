@@ -1,0 +1,394 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "a1e7dbe00b1d22be",
+  "text": "いっすんぼうしは京都の三条のさいしょうどののお屋敷で働くことになりました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "5acda2bb67ed9b77",
+  "text": "いっすんぼうしはさいしょうどののお屋敷に使われるようになってから、体こそ小さくても、まめまめしくよく働きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "6f3f04b92f279212",
+  "text": "大へん利口で、気が利いているものですから、みんなから、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "3d8db7b2a25ce98a",
+  "text": "「いっすんぼうし、いっすんぼうし。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "714d143a8212f9f5",
+  "text": "「いっすんぼうしや。いっすんぼうしや。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "69319040526aa14a",
+  "text": "といって、お供にお連れになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "0bae890476f21c25",
+  "text": "だんだん仲がよくなるうち、何といっても二人とも子供だものですから、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-11": {
+  "file": "s1-11.mp3",
+  "hash": "359022b9b75e4d6e",
+  "text": "いつかお友達のようになって、時々はけんかをしたり、いたずらをし合って、泣いたり笑ったりすることもありました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "7e65c3876f9ed7d6",
+  "text": "ある時またけんかをして、いっすんぼうしが負けました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "1197a7ec259caa71",
+  "text": "くやしまぎれにいっすんぼうしは、そっとお姫さまが昼寝をしておいでになるすきをうかがって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "9a0de1b5375424fc",
+  "text": "自分が殿さまから頂いたお菓子を残らず食べてしまって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "ee1f0341e097ed3f",
+  "text": "残った粉をお姫さまの眠っている口のはたになすりつけておきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "ce689f702bd3b9d8",
+  "text": "とお聞きになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "b42db000e35645ff",
+  "text": "するといっすんぼうしは、さも悲しそうな声をして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "ef8db5f7db9d797c",
+  "text": "「いっすんぼうし、どうした。どうした。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-11": {
+  "file": "s2-11.mp3",
+  "hash": "d2a9e040e4f16143",
+  "text": "「お姫さまがわたくしをぶって、殿さまから頂いたお菓子をみんな取って食べておしまいになりました。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "01fc858a1feb9f79",
+  "text": "そして自分はからっぽになったお菓子の袋を手に持って、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "fd3e3ff19072ba1d",
+  "text": "お庭の真ん中に出て、わざと大きな声でおいおい泣いておりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "943516946c6cbba2",
+  "text": "その声を聞きつけて、殿さまが縁側へ出ていらしって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "90a456e0a9f60d67",
+  "text": "といって、かわいがられました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "ed77dc77808321fc",
+  "text": "このお屋敷に十三になるかわいらしいお姫さまがありました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "23e2a32ce8389541",
+  "text": "いっすんぼうしはこのお姫さまが大好きでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "f5319b032f187956",
+  "text": "お姫さまもいっすんぼうしが大そうお気にいりで、どこへお出かけになるにも、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "079134cbc2bd7437",
+  "text": "「何だって、姫にあんな行儀の悪いまねをさせるのだ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-12": {
+  "file": "s2-12.mp3",
+  "hash": "80fa817ea001f5c6",
+  "text": "といいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-13": {
+  "file": "s2-13.mp3",
+  "hash": "016d2931024bf890",
+  "text": "殿さまはびっくりして、お姫さまのお部屋へ行ってごらんになりますと、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-14": {
+  "file": "s2-14.mp3",
+  "hash": "24f4be22be8da1ee",
+  "text": "お姫さまは口のはたにいっぱいお菓子の粉をつけて、眠っておいでになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "b488fd6db68f521e",
+  "text": "殿さまは大そうおおこりになって、おかあさんを呼んで、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-08": {
+  "file": "s3-08.mp3",
+  "hash": "8bf3609129384773",
+  "text": "「いくら止めても、ばかにしていうことをちっとも聴かないのです。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "e5be6db0fa782e60",
+  "text": "ときびしくおしかりになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "e729ce05864760ce",
+  "text": "するとこのおかあさんは、少しいじの悪い人だったものですから、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "12d0b3cfb78b8c4c",
+  "text": "お姫さまのために自分がしかられたのを大そうくやしがりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "92366857083a8c55",
+  "text": "そしてくやしまぎれに、ありもしないことをいろいろとこしらえて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "3e46917dafc4f80e",
+  "text": "お姫さまがへいぜい大臣のおむすめに似合わず、行儀の悪いことをさんざんに並べて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-09": {
+  "file": "s3-09.mp3",
+  "hash": "1903ed39d3c68be4",
+  "text": "とおいいつけになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-10": {
+  "file": "s3-10.mp3",
+  "hash": "5bbc41a08ac9ae2b",
+  "text": "さいしょうどのはなおなおおおこりになって、いっすんぼうしにいいつけて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-11": {
+  "file": "s3-11.mp3",
+  "hash": "9595f2d25115602a",
+  "text": "お姫さまをお屋敷から追い出して、どこか遠い所へ捨てさせました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "99c7d69f1d7fb1b9",
+  "text": "子供たちは公園で走ったり歌ったりしていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "36791a6b4b427ed1",
+  "text": "この本をお読みになりましたか。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "cdc16b07c85c1a30",
+  "text": "社長はもうお帰りになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:利口": {
+  "file": "v-56ad5fbb6aa5.mp3",
+  "hash": "39220c2bc46f4b6c",
+  "text": "りこう",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:気が利く": {
+  "file": "v-9eaa4c1901d2.mp3",
+  "hash": "10457e7dc284f468",
+  "text": "きがきく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:かわいがる": {
+  "file": "v-082f09ec926e.mp3",
+  "hash": "6efb50577ea8de05",
+  "text": "かわいがる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:お姫さま": {
+  "file": "v-7f5d3f3eba79.mp3",
+  "hash": "76b77baadb679669",
+  "text": "おひめさま",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:仲": {
+  "file": "v-ceaafe95c2ac.mp3",
+  "hash": "0a3471bf8b8f07e2",
+  "text": "なか",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:けんか": {
+  "file": "v-114b1d874203.mp3",
+  "hash": "d25ef92670ef0d1f",
+  "text": "けんか",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:いたずら": {
+  "file": "v-158611b09ce4.mp3",
+  "hash": "6a02cd67a8404b92",
+  "text": "いたずら",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:負ける": {
+  "file": "v-fa2ab7d16909.mp3",
+  "hash": "faaf47956927a3f6",
+  "text": "まける",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "49b9b8a16c28de98",
+  "text": "休みの日は本を読んだり映画を見たりします。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:くやしまぎれ": {
+  "file": "v-28ee274b967b.mp3",
+  "hash": "95dc0f5dee1ef5cb",
+  "text": "くやしまぎれ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:昼寝": {
+  "file": "v-738ddcbf90eb.mp3",
+  "hash": "3427c0616ce6f0ac",
+  "text": "ひるね",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:残らず": {
+  "file": "v-421d0302def0.mp3",
+  "hash": "f43e9461598f2abc",
+  "text": "のこらず",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:わざと": {
+  "file": "v-86425774c7da.mp3",
+  "hash": "74e76271b309f68c",
+  "text": "わざと",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:縁側": {
+  "file": "v-3b27c45c1b9b.mp3",
+  "hash": "217663b3e08efaea",
+  "text": "えんがわ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:行儀": {
+  "file": "v-b994e3f1bed0.mp3",
+  "hash": "fc576c3fbe68bc13",
+  "text": "ぎょうぎ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:しかる": {
+  "file": "v-cacedbf6b840.mp3",
+  "hash": "2969dde0bef07f36",
+  "text": "しかる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}

@@ -187,5 +187,201 @@
   "text": "「なるほどいっすんぼうしに違いない。それでわたしの屋敷に来たのは何の用だ。」",
   "voice": "Sulafat",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "df6ad1883da363af",
+  "text": "「ごめん下さい。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "49a79b5523db0ced",
+  "text": "「わたくしは出世がしたいと思って、京都へわざわざ上ってまいりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-08": {
+  "file": "s3-08.mp3",
+  "hash": "2a7c72aadf653184",
+  "text": "どうぞ一生懸命働きますから、お屋敷でお使いなさって下さいまし。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-09": {
+  "file": "s3-09.mp3",
+  "hash": "bca233ae00b8b6d6",
+  "text": "いっすんぼうしはこういって、ぴょこんとおじぎをしました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-10": {
+  "file": "s3-10.mp3",
+  "hash": "a16dae3066a3096d",
+  "text": "さいしょうどのは笑いながら、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-11": {
+  "file": "s3-11.mp3",
+  "hash": "bd08b94e5c9faea5",
+  "text": "「おもしろい小僧だ。よしよし使ってやろう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "5cfcf908a74bc5d3",
+  "text": "あんなに上手なのだから、毎日練習しているに違いない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "417c36018e632008",
+  "text": "疲れていたとみえて、子供はすぐに寝てしまった。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "19350dfeeea7d2c3",
+  "text": "留守とみえて、何度呼んでも返事がない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:どなる": {
+  "file": "v-d22088380323.mp3",
+  "hash": "436e98fde7584292",
+  "text": "どなる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:聞こえる": {
+  "file": "v-ade59e44b794.mp3",
+  "hash": "050d722e97492b43",
+  "text": "きこえる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:見回す": {
+  "file": "v-2dcebc2af62b.mp3",
+  "hash": "9c1772e46cc44c91",
+  "text": "みまわす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:豆粒": {
+  "file": "v-269e992a34fa.mp3",
+  "hash": "90ddb974d139f834",
+  "text": "まめつぶ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:何者": {
+  "file": "v-63b7b6f690f9.mp3",
+  "hash": "ee476a3dbb030fbc",
+  "text": "なにもの",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:わざわざ": {
+  "file": "v-c6acbf225569.mp3",
+  "hash": "9f7a68dd525a3e92",
+  "text": "わざわざ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:働く": {
+  "file": "v-190cb8e8ff59.mp3",
+  "hash": "b4a646d164b7a760",
+  "text": "はたらく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:おじぎ": {
+  "file": "v-7425a7fbfebb.mp3",
+  "hash": "a54c0614aee00713",
+  "text": "おじぎ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:小僧": {
+  "file": "v-bc07b749887e.mp3",
+  "hash": "2694343093186fae",
+  "text": "こぞう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "4a4ef953b71a85ac",
+  "text": "窓があいているから、家に誰かいるに違いない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-12": {
+  "file": "s3-12.mp3",
+  "hash": "7a0730195a9676ef",
+  "text": "とおっしゃって、そのままお屋敷に置いておやりになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:立ち並ぶ": {
+  "file": "v-60a7fd1e8b07.mp3",
+  "hash": "7515abe1e4210aad",
+  "text": "たちならぶ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:屋敷": {
+  "file": "v-88aa5c80027b.mp3",
+  "hash": "8197554f74adcce6",
+  "text": "やしき",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:門構え": {
+  "file": "v-3f858618114f.mp3",
+  "hash": "02633be2b4f7ff73",
+  "text": "もんがまえ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:家来": {
+  "file": "v-7b91882ccd57.mp3",
+  "hash": "99cb002b4a6bf58e",
+  "text": "けらい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:えらい": {
+  "file": "v-212f85b2b3f6.mp3",
+  "hash": "f7300622e7610911",
+  "text": "えらい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:違いない": {
+  "file": "v-d39c3a31624c.mp3",
+  "hash": "4a7d7eb6930a89e6",
+  "text": "ちがいない",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:玄関": {
+  "file": "v-ae4b043c7a24.mp3",
+  "hash": "6dfb0bd256a580ae",
+  "text": "げんかん",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:大臣": {
+  "file": "v-9b6e75bac6d2.mp3",
+  "hash": "aefd59462073cd1b",
+  "text": "だいじん",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
  }
 }
