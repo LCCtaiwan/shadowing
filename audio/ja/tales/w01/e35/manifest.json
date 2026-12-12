@@ -1,0 +1,457 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "c0606822212a3e46",
+  "text": "いっすんぼうしのいたずらのせいで、お姫さまはお屋敷から追い出されてしまいました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "70c7e7f085a92fd1",
+  "text": "いっすんぼうしはとんだことをいい出して、お姫さまが追い出されるようになったので、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "2438e475668d4ce3",
+  "text": "すっかり気の毒になってしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "fc6700cc2adfbad6",
+  "text": "そこでどこまでもお姫さまのお供をして行くつもりで、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "559d98dc0ce878c8",
+  "text": "まずなにわのおとうさんのうちへお連れしようと思って、鳥羽から舟に乗りました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "780606849813d923",
+  "text": "すると間もなく、ひどいしけになって、舟はずんずん川を下って海の方へ流されました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "fd7dec26671c0844",
+  "text": "それから風のまにまに吹き流されて、とうとうみっかみばんなみの上で暮らして、よっかめに一つの島に着きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "3c61f216597e2b44",
+  "text": "それを見ると、いっすんぼうしは、例のぬいばりの刀をきらりと引き抜いて、ぴょこんと鬼の前へ飛んで出ました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "25abf7bd10046523",
+  "text": "そしてありったけの大きな声を振り立てて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "12ac9082b71eed6e",
+  "text": "その島には今まで話に聞いたこともないようなふしぎな花や木がたくさんあって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "acf0cdbaa24a01c4",
+  "text": "いったい人が住んでいるのかいないのか、いっこうに人らしいものの姿は見えませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "75e17a21b26d2123",
+  "text": "いっすんぼうしはお姫さまを連れて島に上がって、きょろきょろしながら歩いて行きますと、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "14896b7645ffd287",
+  "text": "いつどこから出てきたともなく、二匹の鬼がそこへひょっこり飛び出してきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "edfb6e2e3502a7fb",
+  "text": "そしていきなりお姫さまにとびかかって、ただ一口に食べようとしました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "28e8169ffe70e891",
+  "text": "お姫さまはびっくりして、気が遠くなってしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "c2228e91d73712ca",
+  "text": "「これこれ、このお方をだれだと思う。三条のさいしょうどののひめぎみだぞ。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "1a846a53b6149eaf",
+  "text": "うっかり失礼なまねをすると、このいっすんぼうしが承知しないぞ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "0524068926afa25a",
+  "text": "とどなりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "698f11f6e9599104",
+  "text": "二匹の鬼はこの声に驚いて、よく見ますと、足もとに豆っ粒のような小男が、いばり返って、つッ立っていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-11": {
+  "file": "s2-11.mp3",
+  "hash": "c564c0353a30526a",
+  "text": "鬼はからからと笑いました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "b4ae296d40cfc55c",
+  "text": "「あッ、いたい。あッ、いたい。こりゃたまらん。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "686cf9c000240984",
+  "text": "とじびたをころげ回りました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "120025a6d71a7ef9",
+  "text": "そして苦しまぎれにかっと息をするはずみに、いっすんぼうしはまたぴょこりと口から外へ飛び出しました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-08": {
+  "file": "s3-08.mp3",
+  "hash": "0ccef0293707fdfc",
+  "text": "そして刀を振り上げて、また鬼に切ってかかりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-09": {
+  "file": "s3-09.mp3",
+  "hash": "08f0f1087b32be79",
+  "text": "するともういっぴきの鬼が、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-10": {
+  "file": "s3-10.mp3",
+  "hash": "208c69ad61c30c0b",
+  "text": "「なまいきなちびだ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-12": {
+  "file": "s2-12.mp3",
+  "hash": "5fc131980de0cd10",
+  "text": "「何だ。こんな豆っ粒か。めんどうくさい、のんでしまえ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "45b042a0fb13bc1b",
+  "text": "というが早いか、いっぴきの鬼は、いっすんぼうしをつまみ上げて、ぱっくり一口にのんでしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "359ddf6a06affe5a",
+  "text": "いっすんぼうしは刀を持ったまま、するすると鬼のおなかの中へすべり込んでいきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "414166f0aefd046e",
+  "text": "入るとおなかの中をやたらにかけずり回りながら、ちくりちくりと刀でついて回りました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "0443ca436e503198",
+  "text": "鬼は苦しがって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-11": {
+  "file": "s3-11.mp3",
+  "hash": "3ea96fbfe43eb466",
+  "text": "といって、またいっすんぼうしをつかまえて、あんぐりのんでしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-12": {
+  "file": "s3-12.mp3",
+  "hash": "0a54b7c1d33016f2",
+  "text": "のまれながらいっすんぼうしは、こんどはすばやく躍り上がって、のどの穴から鼻の穴へ抜けて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-13": {
+  "file": "s3-13.mp3",
+  "hash": "5b06fabd0aea1188",
+  "text": "それから眼のうしろへはい上がって、さんざんおにの目玉をつッつきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-14": {
+  "file": "s3-14.mp3",
+  "hash": "7643f5ab1a075d4a",
+  "text": "すると鬼は思わず、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-15": {
+  "file": "s3-15.mp3",
+  "hash": "f117f56d22d45240",
+  "text": "「いたい。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-16": {
+  "file": "s3-16.mp3",
+  "hash": "70164403c5d4b7fc",
+  "text": "とさけんで、飛び上がったはずみに、いっすんぼうしは、目の中からひょいとじびたに飛び下りました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-17": {
+  "file": "s3-17.mp3",
+  "hash": "5f3fb4cafaf4a608",
+  "text": "鬼は目玉が抜け出したかと思って、びっくりして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-18": {
+  "file": "s3-18.mp3",
+  "hash": "946c4a97f4e43fb9",
+  "text": "「大へん、大へん。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-21": {
+  "file": "s3-21.mp3",
+  "hash": "6767a785d72f79f3",
+  "text": "「こりやかなわん。逃げろ、逃げろ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-22": {
+  "file": "s3-22.mp3",
+  "hash": "50e4d6f23f6b3059",
+  "text": "と後を追って行きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "a626a71251b93063",
+  "text": "ベルが鳴るが早いか、子供たちは外へ飛び出した。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "c37ac80246979dc4",
+  "text": "家を出ようとしたとき、電話が鳴りました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "d43c9bff2d901aa3",
+  "text": "猫が魚を取ろうとしています。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-19": {
+  "file": "s3-19.mp3",
+  "hash": "409577bb4b4de3d7",
+  "text": "と、後をも見ずに逃げ出しました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-20": {
+  "file": "s3-20.mp3",
+  "hash": "00c81ce04aee0cb7",
+  "text": "するともういっぴきの鬼も、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "678c105a0b4115a6",
+  "text": "家に着くが早いか、弟はベッドに倒れこんだ。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:気の毒": {
+  "file": "v-33896764ab86.mp3",
+  "hash": "a2ed5202f9fbaf7f",
+  "text": "きのどく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:お供": {
+  "file": "v-d3565ec85a4c.mp3",
+  "hash": "7c6ccfc2cb537367",
+  "text": "おとも",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:しけ": {
+  "file": "v-0e48d4d4f6b9.mp3",
+  "hash": "d7d27cac89c03889",
+  "text": "しけ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:流す": {
+  "file": "v-0168230c7359.mp3",
+  "hash": "d746bbbcfb4b9ea0",
+  "text": "ながす",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:波": {
+  "file": "v-3e847d50a29b.mp3",
+  "hash": "b2f4f306e763ac29",
+  "text": "なみ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:暮らす": {
+  "file": "v-12dfcf24ca7c.mp3",
+  "hash": "25fb4815da16af46",
+  "text": "くらす",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:姿": {
+  "file": "v-2a9e8187a706.mp3",
+  "hash": "98e765d84abdff16",
+  "text": "すがた",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:きょろきょろ": {
+  "file": "v-b095c9393c3b.mp3",
+  "hash": "58ca0ad3188f858a",
+  "text": "きょろきょろ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:思わず": {
+  "file": "v-6ea8f9ac5982.mp3",
+  "hash": "ee40e56484adc237",
+  "text": "おもわず",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:逃げ出す": {
+  "file": "v-acc06e5cb5f7.mp3",
+  "hash": "a097a4d52ef73727",
+  "text": "にげだす",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:鬼": {
+  "file": "v-f3ecc3f7a17e.mp3",
+  "hash": "70fa0dc71a34c575",
+  "text": "おに",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:いきなり": {
+  "file": "v-1754dddeb7e1.mp3",
+  "hash": "e5995c25b7f5ee59",
+  "text": "いきなり",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:気が遠くなる": {
+  "file": "v-1cefb01910ce.mp3",
+  "hash": "b337c92a8530094d",
+  "text": "きがとおくなる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:引き抜く": {
+  "file": "v-3c3b80037ac9.mp3",
+  "hash": "4407eba557803812",
+  "text": "ひきぬく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:承知": {
+  "file": "v-6ea31c34b0b9.mp3",
+  "hash": "38ec30f5c0d99c8f",
+  "text": "しょうち",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:驚く": {
+  "file": "v-a40c83aa575f.mp3",
+  "hash": "5aabf9df9d50963b",
+  "text": "おどろく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:めんどうくさい": {
+  "file": "v-cd0b13db6acb.mp3",
+  "hash": "2aba444774c08cc2",
+  "text": "めんどうくさい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:生意気": {
+  "file": "v-be868fa8cbae.mp3",
+  "hash": "bc3035146cf878b2",
+  "text": "なまいき",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ }
+}

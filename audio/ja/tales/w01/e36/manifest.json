@@ -1,0 +1,219 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "b79ac844e80e3b55",
+  "text": "いっすんぼうしはぬいばりの刀で二匹の鬼を追い払って、お姫さまを守りました。",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "41b70e76f5403447",
+  "text": "「はッは、弱虫め。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "8c8d5c147bdb07e8",
+  "text": "と、いっすんぼうしは、逃げて行く鬼のうしろ姿を気味よさそうにながめて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "a243bb7317d1c562",
+  "text": "「やれやれ、とんだことでした。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "f664e4d77be56651",
+  "text": "といいながら、そこに倒れているお姫さまを抱き起こして、しんせつに介抱しました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "8568686387cec37c",
+  "text": "お姫さまがすっかり正気がついて、立ち上がろうとしますと、すそからころころと小さな槌がころげ落ちました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "6c18383a2241f41a",
+  "text": "「おや、ここにこんなものが。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "52a33ae7505a5b9f",
+  "text": "「これは鬼の忘れて行った打ち出の小槌です。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "e195c507268d507a",
+  "text": "これを振れば、何でもほしいと思うものが出てきます。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-11": {
+  "file": "s1-11.mp3",
+  "hash": "42ac0aa46528431b",
+  "text": "ごらんなさい、今ここでわたしのせいを打ち出してお目にかけますから。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "00e0a407958eb8ca",
+  "text": "と、お姫さまがそれを拾ってお見せになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "6e5416a7d4266fa9",
+  "text": "いっすんぼうしはその槌を手に持って、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "771a7ddb91829ba9",
+  "text": "「いっすんぼうしよ、大きくなれ。あたり前のせいになれ。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "26047f821a61e574",
+  "text": "といいながら、一度振りますとせいがいっしゃくのび、二度振りますとさんじゃくのび、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "70205bdbf22b7a4d",
+  "text": "三度めには六尺に近いりっぱな大男になりました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "98a02f93b79c8f7a",
+  "text": "お姫さまはそのたんびに目をまるくして、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "e1c025d31d83ae0f",
+  "text": "こういって、いっすんぼうしは、打ち出の小槌を振り上げて、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "5a5c9006a148bd83",
+  "text": "といっておいでになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "fe76ff02d7a41027",
+  "text": "いっすんぼうしは大きくなったので、もううれしくってうれしくって、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "19ed46260120beff",
+  "text": "立ったりしゃがんだり、うしろを振り向いたり、前を見たり、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "819c7c471948f21f",
+  "text": "自分で自分の体をめずらしそうにながめていましたが、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "445d42d556533e98",
+  "text": "一通りながめてしまうと、急にみっかみばんなんにも食べないで、おなかのへっていることを思い出しました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "9c03c7fa8cf785a9",
+  "text": "そこでさっそく打ち出の小槌を振って、そこへ食べきれないほどのごちそうを振り出して、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "997c172b1ff070c9",
+  "text": "お姫さまと二人で仲よく食べました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "1dfd1cac4d088699",
+  "text": "このボタンを押せば、ドアがあきます。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "80218c8237df1af5",
+  "text": "「まあ、まあ。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "0dde39f3e3ba6144",
+  "text": "ごちそうを食べてしまうと、こんどは金銀、さんご、るり、めのうと、いろいろの宝を打ち出しました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-08": {
+  "file": "s3-08.mp3",
+  "hash": "3e5bce41eeab8441",
+  "text": "そしていちばんおしまいに、大きな舟を打ち出して、たからものを残らずそれに積み込んで、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-09": {
+  "file": "s3-09.mp3",
+  "hash": "df0031b45b459b25",
+  "text": "お姫さまと二人、また舟に乗って、間もなく日本の国へ帰って来ました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "3c107757ee61d9fc",
+  "text": "早く元気になれ。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "1fc1bce4fdac7bc9",
+  "text": "安ければ、買います。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}

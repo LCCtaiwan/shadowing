@@ -390,5 +390,12 @@
   "text": "しかる",
   "voice": "Schedar",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:追い出す": {
+  "file": "v-37d71599d81a.mp3",
+  "hash": "b5298c5408411f80",
+  "text": "おいだす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
  }
 }
