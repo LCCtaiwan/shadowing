@@ -215,5 +215,124 @@
   "text": "安ければ、買います。",
   "voice": "Sulafat",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "f366b44d6e75a6d1",
+  "text": "がんばれ、最後まで走れ。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:弱虫": {
+  "file": "v-a0a08b5dc84d.mp3",
+  "hash": "a1015b2a3b92879b",
+  "text": "よわむし",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:倒れる": {
+  "file": "v-6b7ec55529a7.mp3",
+  "hash": "4cbcc4c1d1eb3851",
+  "text": "たおれる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:抱き起こす": {
+  "file": "v-666b2e687b47.mp3",
+  "hash": "4ceb9ec6b51b5ea2",
+  "text": "だきおこす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:介抱": {
+  "file": "v-a6774e4123a2.mp3",
+  "hash": "4a1ebd9b70b60437",
+  "text": "かいほう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:正気": {
+  "file": "v-b96817b1bb97.mp3",
+  "hash": "80f5bd9fa52fbc26",
+  "text": "しょうき",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:拾う": {
+  "file": "v-cc9d355dd500.mp3",
+  "hash": "5019b72fc4b7b169",
+  "text": "ひろう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:打ち出の小槌": {
+  "file": "v-ed81cd8d15ea.mp3",
+  "hash": "e35e94fd70b189b3",
+  "text": "うちでのこづち",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:振る": {
+  "file": "v-8555f5c408d7.mp3",
+  "hash": "3aca8c34b515895f",
+  "text": "ふる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:あたり前": {
+  "file": "v-536b4f850ff3.mp3",
+  "hash": "991f95a15fe0ecb9",
+  "text": "あたりまえ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:尺": {
+  "file": "v-6cdf4dad741d.mp3",
+  "hash": "07e123342fbf8bc9",
+  "text": "しゃく",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:めずらしい": {
+  "file": "v-89bc984ee7c6.mp3",
+  "hash": "b0adf241cadd4ed4",
+  "text": "めずらしい",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:思い出す": {
+  "file": "v-6508cf8e3307.mp3",
+  "hash": "112e9685bd0a668b",
+  "text": "おもいだす",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:ごちそう": {
+  "file": "v-6bf9ef2143b9.mp3",
+  "hash": "4a2a36f6085fe739",
+  "text": "ごちそう",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:仲よく": {
+  "file": "v-14ed8a20addd.mp3",
+  "hash": "d2a9c557ccce9396",
+  "text": "なかよく",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:宝物": {
+  "file": "v-cd435c14c23d.mp3",
+  "hash": "e72d3de25d6ce946",
+  "text": "たからもの",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:積み込む": {
+  "file": "v-dde468ac041e.mp3",
+  "hash": "484a26d8aa93dbdb",
+  "text": "つみこむ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
  }
 }

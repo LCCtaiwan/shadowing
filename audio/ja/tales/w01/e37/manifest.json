@@ -1,0 +1,65 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "08fa0408ed1244b1",
+  "text": "いっすんぼうしは打ち出の小槌で大きくなり、お姫さまと宝物を積んだ舟で帰って来ました。",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "0f9d32248681d261",
+  "text": "うちじゅうがみんな集まって、楽しく世の中を送りました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "8c7b9b2c37d8ccf9",
+  "text": "いっすんぼうしがさいしょうどののお姫さまを連れて、鬼が島から宝物を取って、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "58f8386d031956d0",
+  "text": "めでたく帰って来たといううわさが、すぐと世間にひろまって、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "550c09908f4ac858",
+  "text": "やがて天子さまのお耳にまで入りました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "62d4643a474d878b",
+  "text": "そこで天子さまは、ある時、いっすんぼうしをお召しになってごらんになりますと、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "88d9fa0f4a14fbf7",
+  "text": "なるほど気高い様子をしたりっぱな若者でしたから、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "e19223873c1e099a",
+  "text": "これはただ者ではあるまいと、よくよく先祖をお調べさせになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "82a563c01fdbac63",
+  "text": "それでいっすんぼうしのおじいさんが、堀河の中納言というえらい人で、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}
