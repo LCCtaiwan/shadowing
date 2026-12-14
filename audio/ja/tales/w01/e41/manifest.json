@@ -1,0 +1,289 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "daba93518e294cea",
+  "text": "むかし、むかし、あるところに、おじいさんとおばあさんがありました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "0407aefb04fe8478",
+  "text": "ある日、正直おじいさんが、いつものようにくわをかついで、畑をほりかえしていますと、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "a366979ba3f1b6a2",
+  "text": "白も一緒についてきて、そこらをくんくんかぎまわっていましたが、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "11c62962daa71d90",
+  "text": "ふと、おじいさんのすそをくわえて、畑のすみの、大きなえのきの木の下までつれて行って、前足で土をかき立てながら、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "6d8274fe8ca72e5f",
+  "text": "「ここほれ、ワン、ワン。ここほれ、ワン、ワン」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "eeef92a87347f272",
+  "text": "むかし、むかし、あるところに、おじいさんとおばあさんがありました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "1c6d259517ac1c52",
+  "text": "正直な、人のいいおじいさんとおばあさんどうしでしたけれど、子どもがないので、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "eeef490f48b04701",
+  "text": "飼犬の白を、ほんとうの子どものようにかわいがっていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "364bef9717c0ac0f",
+  "text": "白も、おじいさんとおばあさんに、それはよくなついていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "b3e19b01b8c3f509",
+  "text": "すると、おとなりにも、おじいさんとおばあさんがありました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "08f8343845994037",
+  "text": "このほうは、いけない、欲ばりのおじいさんとおばあさんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "7250d2df25692d15",
+  "text": "ですから、おとなりの白をにくらしがって、きたならしがって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "01c8e7920d66af26",
+  "text": "いつもいじのわるいことばかりしていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "2b3889e2678280cb",
+  "text": "となきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "7d32ea071efd51af",
+  "text": "弟は新しいゲームをほしがっています。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "7225bd866d27afe9",
+  "text": "子どもが暗いところをこわがる。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "49827b000fd4b1f2",
+  "text": "妹は人形のようにかわいい。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "a0d0627a8930da26",
+  "text": "夢のように楽しい一日でした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:掘り返す": {
+  "file": "v-fb7470cadc7a.mp3",
+  "hash": "a1f4cab76958867b",
+  "text": "ほりかえす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:嗅ぎ回る": {
+  "file": "v-55b841544a38.mp3",
+  "hash": "3ef5bcbf16d5713d",
+  "text": "かぎまわる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:すそ": {
+  "file": "v-b361d743b8a8.mp3",
+  "hash": "34a5b45ecfe4a519",
+  "text": "すそ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:掘る": {
+  "file": "v-ef8171dd4e10.mp3",
+  "hash": "f1e71a647d6e6d33",
+  "text": "ほる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:穴": {
+  "file": "v-252bc00d798b.mp3",
+  "hash": "9916d633077f26bf",
+  "text": "あな",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:光る": {
+  "file": "v-d03e3b08dea1.mp3",
+  "hash": "37408ed4b0080b11",
+  "text": "ひかる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:小判": {
+  "file": "v-54a655fdb598.mp3",
+  "hash": "5dbb6e330b735f57",
+  "text": "こばん",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:お金持ち": {
+  "file": "v-27b26519d418.mp3",
+  "hash": "cc0801f160927275",
+  "text": "おかねもち",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:正直": {
+  "file": "v-e0323ce373a7.mp3",
+  "hash": "4af1e63eb8eb2ba9",
+  "text": "しょうじき",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:飼い犬": {
+  "file": "v-0ac6796f7469.mp3",
+  "hash": "e934ffb9845e9d49",
+  "text": "かいいぬ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:かわいがる": {
+  "file": "v-082f09ec926e.mp3",
+  "hash": "6efb50577ea8de05",
+  "text": "かわいがる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:なつく": {
+  "file": "v-464ac6bb6525.mp3",
+  "hash": "c90ea709cab736d1",
+  "text": "なつく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:欲張り": {
+  "file": "v-a27bb42ae6b6.mp3",
+  "hash": "62d0a82085d15f6d",
+  "text": "よくばり",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:意地が悪い": {
+  "file": "v-6d52e95bc778.mp3",
+  "hash": "92dc6a1fe6ebf449",
+  "text": "いじがわるい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:くわ": {
+  "file": "v-34df24a842a4.mp3",
+  "hash": "10f95fb93e88ee65",
+  "text": "くわ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:畑": {
+  "file": "v-4ed1a566f878.mp3",
+  "hash": "a9cf711c5b922fda",
+  "text": "はたけ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "aff3cf90b5d625d4",
+  "text": "と、おじいさんはいいながら、くわを入れてみますと、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "0628857d55c1b2f4",
+  "text": "かちりと音がして、穴のそこできらきら光るものがありました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "c345286cc6789148",
+  "text": "ずんずんほって行くと、小判がたくさん、出てきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "78ccc0f40f40b48c",
+  "text": "おじいさんはびっくりして、大きな声でおばあさんをよびたてて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "4afa32db302a168e",
+  "text": "えんやら、えんやら、小判をうちのなかへはこび込みました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "99796ac0d5a534f8",
+  "text": "正直なおじいさんとおばあさんは、きゅうにお金持ちになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "5ea250e2c4af782f",
+  "text": "「なんだな、なんだな」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ }
+}

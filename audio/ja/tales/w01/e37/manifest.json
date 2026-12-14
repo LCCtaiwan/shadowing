@@ -61,5 +61,194 @@
   "text": "それでいっすんぼうしのおじいさんが、堀河の中納言というえらい人で、",
   "voice": "Sulafat",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "df9529ab1c65701e",
+  "text": "あの人はもう来るまい。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "0f96dd9cd2048d0d",
+  "text": "むじつの罪で田舎に追われて出来た子が、いっすんぼうしのおとうさんで、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "1675473308d08c42",
+  "text": "それからおかあさんという人も、やはりもとは伏見の少将といった、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "cf79d7ee9d5b0716",
+  "text": "これもえらい人の種だということが分かりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "93391c8d3fb80048",
+  "text": "天子さまはさっそく、いっすんぼうしに位をおさずけになって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "e68ebc79812b1f8b",
+  "text": "堀河の少将とお呼ばせになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "cdf6c4c2a7cb89cb",
+  "text": "堀河の少将は、改めてさんじょうさいしょうどののお許しをうけて、お姫さまをお嫁さんにもらいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "ca801812738601e1",
+  "text": "そしてせっつのくにのなにわから、おとうさんやおかあさんを呼び寄せて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "06596b0046128da0",
+  "text": "彼がうそをつくことはあるまい。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "fd344bac742eb5e0",
+  "text": "調べたら、その店はげつようびが休みだということが分かりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:うわさ": {
+  "file": "v-62ddb7d19a40.mp3",
+  "hash": "30745fb4bbc6fb9e",
+  "text": "うわさ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:世間": {
+  "file": "v-f73523ba1f58.mp3",
+  "hash": "635c8e6f3af06243",
+  "text": "せけん",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:広まる": {
+  "file": "v-37ce61bb82fb.mp3",
+  "hash": "6a8ce3a22fcde489",
+  "text": "ひろまる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:天子": {
+  "file": "v-f813d65b2f2e.mp3",
+  "hash": "29a77e52585eda57",
+  "text": "てんし",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:召す": {
+  "file": "v-42c71cd57352.mp3",
+  "hash": "7fc9bcc411104ab4",
+  "text": "めす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:気高い": {
+  "file": "v-1c71f94e5389.mp3",
+  "hash": "dc70535fb3e7a1e9",
+  "text": "けだかい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:様子": {
+  "file": "v-fb7e321824e7.mp3",
+  "hash": "f2d4b957a64c43aa",
+  "text": "ようす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:若者": {
+  "file": "v-1b4eee6e0384.mp3",
+  "hash": "efbe3651a9c489eb",
+  "text": "わかもの",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:先祖": {
+  "file": "v-63486edb2b03.mp3",
+  "hash": "ba5e8bdd9566e794",
+  "text": "せんぞ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:調べる": {
+  "file": "v-7cb0fbf7cb83.mp3",
+  "hash": "b4a331635e4f50d3",
+  "text": "しらべる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:罪": {
+  "file": "v-b1b34b6e834b.mp3",
+  "hash": "71692c8a33c7c863",
+  "text": "つみ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:田舎": {
+  "file": "v-5eddfcc5a5ab.mp3",
+  "hash": "1d12942f7b3c6018",
+  "text": "いなか",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:位": {
+  "file": "v-3c780da3dbd6.mp3",
+  "hash": "7d1c31db0b6b5aab",
+  "text": "くらい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:お嫁さん": {
+  "file": "v-184f2dcbd638.mp3",
+  "hash": "01a536ad25aac4d9",
+  "text": "およめさん",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:呼び寄せる": {
+  "file": "v-b1bbd1c6405a.mp3",
+  "hash": "c4e76ea437ddf8dc",
+  "text": "よびよせる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:世の中": {
+  "file": "v-9bba534d0886.mp3",
+  "hash": "49605a07bac1273a",
+  "text": "よのなか",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "4ec0348e6b8bec61",
+  "text": "話してみて、同じ町の出身だということが分かりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
  }
 }

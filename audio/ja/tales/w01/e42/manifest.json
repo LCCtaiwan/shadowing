@@ -1,0 +1,261 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "545b0d21603260b0",
+  "text": "正直おじいさんは、白が「ここほれ、ワン、ワン」とないたところをほって、小判を見つけました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "8b2ca68d99972cf5",
+  "text": "すると、おとなりの欲ばりおじいさんが、それをきいてたいへんうらやましがって、さっそく白をかりにきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "0066b8f7c804caa7",
+  "text": "正直おじいさんは、人がいいものですから、うっかり白をかしてやりますと、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "91a98040d6ed31dc",
+  "text": "欲ばりおじいさんは、いやがる白の首になわをつけて、ぐんぐん、畑のほうへひっぱって行きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "1fdd54e07b539523",
+  "text": "といいながら、よけいつよくひっぱりますと、白は苦しがって、やたらに、そこらの土をひっかきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "3e5160ea47894d91",
+  "text": "欲ばりおじいさんは、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "c06f931ded2dd7ed",
+  "text": "「うん、ここか。しめたぞ、しめたぞ」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "0edbe3ab0e607772",
+  "text": "「これは白の形見だ」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "924719ec3bddd006",
+  "text": "といいながら、ほりはじめましたが、ほっても、ほっても出てくるものは、石ころやかわらのかけらばかりでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "068a1d91b7baf614",
+  "text": "それでもかまわず、やたらにほって行きますと、ぷんとくさいにおいがして、きたないものが、うじゃうじゃ、出てきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "8cf540835e588e62",
+  "text": "欲ばりおじいさんは、「くさい」とさけんで、鼻をおさえました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-11": {
+  "file": "s1-11.mp3",
+  "hash": "7e6b0f60c00f3c64",
+  "text": "そうして、腹立ちまぎれに、いきなりくわをふり上げて、白のあたまから打ちおろしますと、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-12": {
+  "file": "s1-12.mp3",
+  "hash": "de9843a1fb00eae9",
+  "text": "かわいそうに、白はひと声、「きゃん」とないたなり、死んでしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "5b38a5c3db6edd32",
+  "text": "正直おじいさんとおばあさんは、あとでどんなにかなしがったでしょう。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "4f4af6416c6e178f",
+  "text": "けれども死んでしまったものはしかたがありませんから、涙をこぼしながら、白の死骸を引きとって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "fe92daa5c2ae0694",
+  "text": "お庭のすみに穴をほって、ていねいにうずめてやって、お墓の代りにちいさいまつの木をいっぽん、その上にうえました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "f45f635690256222",
+  "text": "するとそのまつが、みるみるそだって行って、やがてりっぱな大木になりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "946863d5a4a26edc",
+  "text": "こうおじいさんはいって、そのまつを切って、うすをこしらえました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "fafe2f0b3b5fc9fa",
+  "text": "そうして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "34923e07541c4445",
+  "text": "「おれの畑にも小判がうまっているはずだ。さあ、どこだ、どこだ」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "76a8b4c00e9ac5d5",
+  "text": "と、つきはじめますと、ふしぎなことには、いくらついてもついても、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "bb4f82151f713061",
+  "text": "あとからあとから、お米がふえて、みるみるうすにあふれて、そとにこぼれ出して、やがて、台所いっぱいお米になってしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "bd4f874ea615d540",
+  "text": "かぎはかばんの中にあるはずだ。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "90c98315fa9fed59",
+  "text": "「白はおもちがすきだったから」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "9567fed4d76ce6f5",
+  "text": "田中さんはもう家に着いたはずです。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "9ada1b8c7a1a97b1",
+  "text": "といって、うすのなかにお米を入れて、おばあさんとふたりで、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "18be6ebf0c0c437e",
+  "text": "歩いても歩いても、駅が見えない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "37925977b510a2db",
+  "text": "「ぺんたらこっこ、ぺんたらこっこ」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "2abafcaea9e0f89f",
+  "text": "書いても書いても、宿題が終わらない。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:うらやましがる": {
+  "file": "v-1507c8b61c94.mp3",
+  "hash": "b6fa0a9b8a8921e8",
+  "text": "うらやましがる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:貸す": {
+  "file": "v-c2c207005c53.mp3",
+  "hash": "8d28f804ab5161ee",
+  "text": "かす",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:縄": {
+  "file": "v-87258a7c9720.mp3",
+  "hash": "257a67d06ac72226",
+  "text": "なわ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:引っ張る": {
+  "file": "v-200c58aa96f7.mp3",
+  "hash": "117964faad38b4f2",
+  "text": "ひっぱる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:埋まる": {
+  "file": "v-8a330f42852c.mp3",
+  "hash": "75d93794580e6586",
+  "text": "うまる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:苦しい": {
+  "file": "v-b6054a85a70f.mp3",
+  "hash": "95b2dda6f6a79322",
+  "text": "くるしい",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:しめた": {
+  "file": "v-fdfb9ce5d7c8.mp3",
+  "hash": "59cd23632c86a3f7",
+  "text": "しめた",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:かわら": {
+  "file": "v-b5fb74700db4.mp3",
+  "hash": "877e2e9210c1e7a5",
+  "text": "かわら",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}

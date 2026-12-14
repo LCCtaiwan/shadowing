@@ -1531,5 +1531,61 @@
   "text": "さむらい",
   "voice": "Schedar",
   "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:サンタクロース": {
+  "file": "v-07c7d611bc7c.mp3",
+  "hash": "e79db1e2cab21bcc",
+  "text": "サンタクロース",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:桟橋": {
+  "file": "v-b0b1cddf5fbc.mp3",
+  "hash": "6c5d92bf3129a33a",
+  "text": "さんばし",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:賛美": {
+  "file": "v-5017bf29114b.mp3",
+  "hash": "c0fbe2d14935b0e7",
+  "text": "さんび",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:山腹": {
+  "file": "v-c9f782591d33.mp3",
+  "hash": "9782584e831cb6a3",
+  "text": "さんぷく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:産婦人科": {
+  "file": "v-e5c297092f7e.mp3",
+  "hash": "971c6fdc49700cd4",
+  "text": "さんふじんか",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:産物": {
+  "file": "v-0dde9b587e29.mp3",
+  "hash": "937801a760dd2a4a",
+  "text": "さんぶつ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:山脈": {
+  "file": "v-95d2f8e79833.mp3",
+  "hash": "2cc012681551671d",
+  "text": "さんみゃく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:仕上がり": {
+  "file": "v-a70c5de0f6e1.mp3",
+  "hash": "84ae694acbb74135",
+  "text": "しあがり",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
  }
 }
