@@ -257,5 +257,68 @@
   "text": "かわら",
   "voice": "Schedar",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:腹立ちまぎれ": {
+  "file": "v-65972b54a932.mp3",
+  "hash": "07954ac401cfd47d",
+  "text": "はらだちまぎれ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:お墓": {
+  "file": "v-0c57eb117a4d.mp3",
+  "hash": "505bfe804fc15dd1",
+  "text": "おはか",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:みるみる": {
+  "file": "v-883b5971ed31.mp3",
+  "hash": "a95a45fdc7503152",
+  "text": "みるみる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:形見": {
+  "file": "v-8b2bb4b81e96.mp3",
+  "hash": "0b559859aed5af4a",
+  "text": "かたみ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:臼": {
+  "file": "v-117ca8d9c0db.mp3",
+  "hash": "bf4298c990f44a43",
+  "text": "うす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:搗く": {
+  "file": "v-c07ca49f4c4c.mp3",
+  "hash": "a0bd47cf88055161",
+  "text": "つく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:あふれる": {
+  "file": "v-94e44718d141.mp3",
+  "hash": "2eba306941e05b73",
+  "text": "あふれる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:台所": {
+  "file": "v-671a626447c2.mp3",
+  "hash": "bffec1bc45706b1d",
+  "text": "だいどころ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:仕方がない": {
+  "file": "v-0e6fe1593fe1.mp3",
+  "hash": "c1829059e538e024",
+  "text": "しかたがない",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
  }
 }

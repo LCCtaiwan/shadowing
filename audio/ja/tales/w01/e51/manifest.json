@@ -1,0 +1,72 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "f519f9e6db11ad43",
+  "text": "むかし、むかし、あるところにおじいさんとおばあさんがありました。",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "8fc186e433c87334",
+  "text": "「この舌がそんなわるさをしたのか。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "0a479f154b8bcc8c",
+  "text": "と言って、はさみで舌をちょん切ってしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "b8b3ed49225bffa2",
+  "text": "そして、「さあ、どこへでも出ていけ。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "906a11fb2ab351b3",
+  "text": "むかし、むかし、あるところにおじいさんとおばあさんがありました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "8c9ef8d98a20f9c2",
+  "text": "子供がないものですから、おじいさんはすずめの子をいち羽、だいじにして、かごに入れて飼っておきました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "9302b26f800f752a",
+  "text": "ある日おじいさんはいつものように山へしばかりに行って、おばあさんは井戸ばたで洗濯をしていました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "9e96658f35eb5d0a",
+  "text": "その洗濯に使うのりをおばあさんが台所へ忘れていった留守に、すずめの子がちょろちょろかごから歩き出して、のりを残らずなめてしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "bacff18878a27c1e",
+  "text": "おばあさんはのりを取りに帰って来ますと、お皿の中にはきれいにのりがありませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-11": {
+  "file": "s1-11.mp3",
+  "hash": "6f93d0e395c17687",
+  "text": "と言って放しました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}

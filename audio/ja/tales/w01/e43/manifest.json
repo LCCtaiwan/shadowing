@@ -1,0 +1,485 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "4848268176a6edb2",
+  "text": "欲ばりおじいさんに白をころされたあと、正直おじいさんは白のまつの木でうすを作り、お米をたくさんつきました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "bde71fd3440a72c9",
+  "text": "するとこんども、おとなりの欲ばりおじいさんとおばあさんがそれを知ってうらやましがって、またずうずうしくうすをかりにきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "5bec6309d7002e7d",
+  "text": "人のいいおじいさんとおばあさんは、こんどもうっかりうすをかしてやりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "e3ec5326d2bf61db",
+  "text": "うすをかりるとさっそく、欲ばりおじいさんは、うすのなかにお米を入れて、おばあさんをあいてに、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "1e48741a08666bd4",
+  "text": "「ぺんたらこっこ、ぺんたらこっこ」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "d715b1b98e2f2a33",
+  "text": "でも、もしてしまったものはしかたがありませんから、がっかりしながら、ざるのなかに、のこった灰をかきあつめて、しおしおうちへ帰りました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "0d42f6c105bbfe14",
+  "text": "と、つきはじめましたが、どうしてお米がわき出すどころか、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "f60cc45aec1f993f",
+  "text": "こんどもぷんといやなにおいがして、なかからうじゃうじゃ、きたないものが出てきて、うすにあふれて、そとにこぼれ出して、やがて、台所いっぱい、きたないものだらけになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "1671d0982861adde",
+  "text": "欲ばりおじいさんは、またかんしゃくをおこして、うすをたたきこわして、まきにしてもしてしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "7cbec028736bceb6",
+  "text": "正直おじいさんは、うすを返してもらいに行きますと、灰になっていましたから、びっくりしました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "ec594a574100579d",
+  "text": "「おばあさん、白のまつの木が、灰になってしまったよ」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "98cd28ba0784b959",
+  "text": "こういっておじいさんは、お庭のすみの白のお墓のところまで、灰をかかえて行ってまきますと、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "8c128097c6bb15aa",
+  "text": "どこからか、すうすうあたたかい風が吹いてきて、ぱっと、灰をお庭いっぱいに吹きちらしました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "0394bef1fffa7729",
+  "text": "するとどうでしょう、そこらに枯れ木のまま立っていたうめの木や、さくらの木が、灰をかぶると、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "0caa5af8b0fdf99f",
+  "text": "みるみるそれが花になって、よそはまだ冬のさなかなのに、おじいさんのお庭ばかりは、すっかり春げしきになってしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "372482194c3640b8",
+  "text": "おじいさんは、手をたたいてよろこびました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "fa38179cb39d186f",
+  "text": "「はなさかじじい、はなさかじじい、日本一のはなさかじじい、枯れ木に花を咲かせましょう」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "b8b7f559420c9434",
+  "text": "と、往来をよんであるきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "0188bf675591ffdc",
+  "text": "すると、むこうから殿さまが、馬にのって、おおぜい家来をつれて、狩から帰ってきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "a8ffcce10d116974",
+  "text": "殿さまは、おじいさんをよんで、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "39c7cf76933d8491",
+  "text": "「ほう、めずらしいじじいだ。ではそこのさくらの枯れ木に、花を咲かせて見せよ」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "74ecf54f0ac5f3f0",
+  "text": "といいつけました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "4bbe76c982b81285",
+  "text": "おじいさんは、さっそくざるをかかえて、さくらの木に上がって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "f4e6859cf71c5563",
+  "text": "「きんのさくら、さらさら。銀のさくら、さらさら」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "08f4708b7a48c03b",
+  "text": "といいながら、灰をつかんでふりまきますと、みるみる花が咲き出して、やがていちめん、さくらの花ざかりになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-08": {
+  "file": "s3-08.mp3",
+  "hash": "a2e4890ab0c25a64",
+  "text": "殿さまはびっくりして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "6523e1e22dface2c",
+  "text": "そこで、おじいさんは、ざるにのこった灰をかかえて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-10": {
+  "file": "s3-10.mp3",
+  "hash": "0496b8345efe32ce",
+  "text": "といって、おじいさんをほめて、たくさんにごほうびをくださいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-11": {
+  "file": "s3-11.mp3",
+  "hash": "ade3c8c11cd33648",
+  "text": "するとまた、おとなりの欲ばりおじいさんが、それをきいて、うらやましがって、のこっている灰をかきあつめてざるに入れて、正直おじいさんのまねをして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-12": {
+  "file": "s3-12.mp3",
+  "hash": "3bd6e100cdbe630b",
+  "text": "「はなさかじじい、はなさかじじい、日本一のはなさかじじい、枯れ木に花を咲かせましょう」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-15": {
+  "file": "s3-15.mp3",
+  "hash": "2409f6d5b3ba402a",
+  "text": "「こないだのはなさかじじいがきたな。また花を咲かせて見せよ」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "954f5769701d339a",
+  "text": "「これはおもしろい。ついでに、いっそ、ほうぼうの木に花を咲かせてやりましょう」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-16": {
+  "file": "s3-16.mp3",
+  "hash": "80fa817ea001f5c6",
+  "text": "といいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-17": {
+  "file": "s3-17.mp3",
+  "hash": "793dc945d4be25f1",
+  "text": "欲ばりおじいさんは、とくいらしい顔をしながら、灰を入れたざるをかかえて、さくらの木に上がって、おなじように、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-18": {
+  "file": "s3-18.mp3",
+  "hash": "dcc23f2a6d5ee224",
+  "text": "「きんのさくら、さらさら。銀のさくら、さらさら」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-23": {
+  "file": "s3-23.mp3",
+  "hash": "cd50d0336d2cea96",
+  "text": "「にせもののはなさかじじいにちがいない。ふとどきなやつだ」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-19": {
+  "file": "s3-19.mp3",
+  "hash": "e6423ecb3a1f55af",
+  "text": "ととなえながら、やたらに灰をふりまきましたが、いっこうに花は咲きません。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-20": {
+  "file": "s3-20.mp3",
+  "hash": "ed28339c09922106",
+  "text": "するうち、どっとひどい風が吹いてきて、灰は遠慮なしに四方八方へ、ばらばら、ばらばらちって、殿さまやご家来の目や鼻のなかへはいりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-21": {
+  "file": "s3-21.mp3",
+  "hash": "44676970ee70fb48",
+  "text": "そこでもここでも、目をこするやら、くしゃみをするやら、あたまの毛をはらうやら、たいへんなさわぎになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-22": {
+  "file": "s3-22.mp3",
+  "hash": "41e19a43d248c146",
+  "text": "殿さまはたいそうお腹立ちになって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-24": {
+  "file": "s3-24.mp3",
+  "hash": "2a43c88a5dbecd8c",
+  "text": "といって、欲ばりおじいさんを、しばらせてしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-25": {
+  "file": "s3-25.mp3",
+  "hash": "568f4f5a74294889",
+  "text": "おじいさんは、「ごめんなさい。ごめんなさい」といいましたが、とうとうろう屋へつれて行かれました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-13": {
+  "file": "s3-13.mp3",
+  "hash": "bfdbedd766a8cea9",
+  "text": "と、往来をどなってあるきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-14": {
+  "file": "s3-14.mp3",
+  "hash": "e3a22766e8ba12af",
+  "text": "するとこんども、殿さまがとおりかかって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-09": {
+  "file": "s3-09.mp3",
+  "hash": "27033b170130ebcc",
+  "text": "「これはみごとだ。これはふしぎだ」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "2f32efe017072a8b",
+  "text": "雨はやむどころか、ますます強くなった。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "ea90ae40efd568df",
+  "text": "このかばんは高いにちがいない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:ずうずうしい": {
+  "file": "v-a41f2717b02e.mp3",
+  "hash": "adcc60bf79d18a3a",
+  "text": "ずうずうしい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:かんしゃく": {
+  "file": "v-9b8cd081e862.mp3",
+  "hash": "6a65f1e749ea8ef1",
+  "text": "かんしゃく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:薪": {
+  "file": "v-2d87e019d0ca.mp3",
+  "hash": "09f6059d5fe9b2bd",
+  "text": "まき",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:燃す": {
+  "file": "v-0e65a2621a08.mp3",
+  "hash": "85ef00b6d0ad131c",
+  "text": "もす",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:灰": {
+  "file": "v-e35004cc6041.mp3",
+  "hash": "354c2b0d845883a0",
+  "text": "はい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:ざる": {
+  "file": "v-ddc498e1b8a6.mp3",
+  "hash": "73264f9fab3b650f",
+  "text": "ざる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:吹き散らす": {
+  "file": "v-5322f864cf9d.mp3",
+  "hash": "5b0e8c3f84fa8575",
+  "text": "ふきちらす",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:枯れ木": {
+  "file": "v-1e165669c5a7.mp3",
+  "hash": "9bd4b3a185fe92da",
+  "text": "かれき",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:さなか": {
+  "file": "v-4bf154915bab.mp3",
+  "hash": "74c137747004268f",
+  "text": "さなか",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:咲かせる": {
+  "file": "v-af4c4cb374c6.mp3",
+  "hash": "22214932a337599f",
+  "text": "さかせる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:殿様": {
+  "file": "v-7a67b067bb84.mp3",
+  "hash": "c54dd4ed31e29f64",
+  "text": "とのさま",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:家来": {
+  "file": "v-7b91882ccd57.mp3",
+  "hash": "99cb002b4a6bf58e",
+  "text": "けらい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:見事": {
+  "file": "v-f44b35488f94.mp3",
+  "hash": "793bd2cac719bcd1",
+  "text": "みごと",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:ごほうび": {
+  "file": "v-545267fe5bcf.mp3",
+  "hash": "dc9f7e76b01783c1",
+  "text": "ごほうび",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:得意": {
+  "file": "v-3d0255944c75.mp3",
+  "hash": "d1ba2898aa2dc965",
+  "text": "とくい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:遠慮なし": {
+  "file": "v-87cb77867dbe.mp3",
+  "hash": "96b8151203e77933",
+  "text": "えんりょなし",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "820a0d95d28a16b0",
+  "text": "休むどころか、昼ご飯を食べる時間もなかった。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "82a24a37e5891942",
+  "text": "電気がついているから、だれかいるにちがいない。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:くしゃみ": {
+  "file": "v-7f92625e3ace.mp3",
+  "hash": "65c850ecb7f65d87",
+  "text": "くしゃみ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:偽物": {
+  "file": "v-176a0c0ca385.mp3",
+  "hash": "ea6dbf4c0c1fae83",
+  "text": "にせもの",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:不届き": {
+  "file": "v-2e627e0908e7.mp3",
+  "hash": "8b3ffaa2d6a5bf5d",
+  "text": "ふとどき",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:牢屋": {
+  "file": "v-0724e1bb7e09.mp3",
+  "hash": "af7e8679b75019e1",
+  "text": "ろうや",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}
