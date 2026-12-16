@@ -68,5 +68,264 @@
   "text": "と言って放しました。",
   "voice": "Sulafat",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "48fb4d667681ca70",
+  "text": "そののりはみんなすずめがなめてしまったことが分かると、いじのわるいおばあさんはたいへんおこって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "b229afbc100a22db",
+  "text": "かわいそうに、小さなすずめをつかまえて、むりに口をあかせながら、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-12": {
+  "file": "s1-12.mp3",
+  "hash": "fa81cd2649a73a62",
+  "text": "すずめは悲しそうな声で、「いたい、いたい。」と鳴きながら、飛んでいきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "6dde7ffa51982596",
+  "text": "夕方になって、おじいさんはしばを背負って、山から帰って来て、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "c2b875a41a930e42",
+  "text": "「ああくたびれた、すずめもおなかがすいたろう。さあさあ、えさをやりましょう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "1e26be3389fa877a",
+  "text": "と言い言い、かごの前へ行ってみますと、中にはすずめはいませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "b783604aa37ecd7a",
+  "text": "おじいさんはおどろいて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "e3831634f2e7ac1c",
+  "text": "「おばあさん、おばあさん、すずめはどこへ行ったろう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "7d1696083250bfb4",
+  "text": "と言いますと、おばあさんは、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "e82bdc3aff58aea2",
+  "text": "「すずめですか、あれはわたしのだいじなのりをなめたから、舌を切っておい出してしまいましたよ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "745c8bd87af2c0e2",
+  "text": "「まあ、かわいそうに。ひどいことをするなあ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "5fc76a18a64cbc11",
+  "text": "とおじいさんは言って、がっかりした顔をしていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "fc647818394d048b",
+  "text": "道がこんでいたものですから、おくれてしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "9a8e8379cf1b17e1",
+  "text": "はじめてだったものですから、よく分かりませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "3b64a025331203af",
+  "text": "ケーキを全部食べてしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "37b6cde5d46a09c1",
+  "text": "電車の中にかさを忘れてしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:子供": {
+  "file": "v-9f4c7679ac14.mp3",
+  "hash": "56545bff7d458838",
+  "text": "こども",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:飼う": {
+  "file": "v-555e322eca45.mp3",
+  "hash": "1d8148b223b7cb0e",
+  "text": "かう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:しば刈り": {
+  "file": "v-b18947dbcb27.mp3",
+  "hash": "5d86f8fe608d09cc",
+  "text": "しばかり",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:井戸": {
+  "file": "v-b6c25a429459.mp3",
+  "hash": "3257c3842e6f3118",
+  "text": "いど",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:洗濯": {
+  "file": "v-996571bcde45.mp3",
+  "hash": "5c0ee7f7fd264cf2",
+  "text": "せんたく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:台所": {
+  "file": "v-671a626447c2.mp3",
+  "hash": "bffec1bc45706b1d",
+  "text": "だいどころ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:忘れる": {
+  "file": "v-f51ca9c86953.mp3",
+  "hash": "73db6d465f1c0223",
+  "text": "わすれる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:留守": {
+  "file": "v-f15df0c2719d.mp3",
+  "hash": "99b89c4b1e2b40dd",
+  "text": "るす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:残らず": {
+  "file": "v-421d0302def0.mp3",
+  "hash": "f43e9461598f2abc",
+  "text": "のこらず",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:なめる": {
+  "file": "v-3370fc02af4b.mp3",
+  "hash": "2df6ae738520fe79",
+  "text": "なめる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:皿": {
+  "file": "v-d96ffa7c8e1e.mp3",
+  "hash": "0ecc02aef5801b72",
+  "text": "さら",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:舌": {
+  "file": "v-93cc79cd805b.mp3",
+  "hash": "47ec58528a93a1c9",
+  "text": "した",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:放す": {
+  "file": "v-84983f9efad0.mp3",
+  "hash": "03dfc661fadc45a7",
+  "text": "はなす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:悲しい": {
+  "file": "v-8e0c732a4bb1.mp3",
+  "hash": "1ded47a2b8c60844",
+  "text": "かなしい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:鳴く": {
+  "file": "v-b1acc4e496d8.mp3",
+  "hash": "035532f6412681d1",
+  "text": "なく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:背負う": {
+  "file": "v-dcec22d25057.mp3",
+  "hash": "f2315b554ef1253e",
+  "text": "せおう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "0d9d8a3a74bc1d97",
+  "text": "とへいきな顔をして言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:くたびれる": {
+  "file": "v-8b621ef2da73.mp3",
+  "hash": "d2495c84456e6691",
+  "text": "くたびれる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:えさ": {
+  "file": "v-7d91af7a72a5.mp3",
+  "hash": "9e6d146d53de9fb3",
+  "text": "えさ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:平気": {
+  "file": "v-adda1fc315db.mp3",
+  "hash": "a56009044e97fa1f",
+  "text": "へいき",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:がっかり": {
+  "file": "v-c5c0f17f4cbd.mp3",
+  "hash": "466ef03018771dff",
+  "text": "がっかり",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
  }
 }

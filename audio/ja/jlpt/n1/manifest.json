@@ -1811,5 +1811,61 @@
   "text": "けつごう",
   "voice": "Schedar",
   "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:決算": {
+  "file": "v-a1052439e17d.mp3",
+  "hash": "b49b94116ef42d38",
+  "text": "けっさん",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:月謝": {
+  "file": "v-0344ad717c25.mp3",
+  "hash": "255850f2bcc06ad4",
+  "text": "げっしゃ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:決勝": {
+  "file": "v-1e6598a800db.mp3",
+  "hash": "b69f1cea14135271",
+  "text": "けっしょう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:結晶": {
+  "file": "v-98d1ea53b899.mp3",
+  "hash": "b69f1cea14135271",
+  "text": "けっしょう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:結成": {
+  "file": "v-ef7cb0f059a7.mp3",
+  "hash": "9532a4c8d9954828",
+  "text": "けっせい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:結束": {
+  "file": "v-824ad1733aa9.mp3",
+  "hash": "5103226824bd0bd2",
+  "text": "けっそく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:げっそり": {
+  "file": "v-89b90a931f18.mp3",
+  "hash": "3c11461ae239b190",
+  "text": "げっそり",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:決断": {
+  "file": "v-24a4a45eb2ac.mp3",
+  "hash": "39eb113e50053d99",
+  "text": "けつだん",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
  }
 }

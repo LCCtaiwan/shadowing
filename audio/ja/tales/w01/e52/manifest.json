@@ -1,0 +1,345 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "899f7ae9dcc806c9",
+  "text": "いじのわるいおばあさんが、のりをなめたすずめの舌を切って、追い出してしまいました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "7734e6e1448ff00c",
+  "text": "おじいさんは、すずめが舌を切られてどこへ行ったか心配でたまりませんので、あくる日は、よがあけるとさっそく出かけていきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "ca6030fc1b1e4a74",
+  "text": "おじいさんは道々、つえをついて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "f9c09a1a11e9e2e3",
+  "text": "と呼びながら、あてもなくたずねて歩きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "744c1106bb93d8da",
+  "text": "野を越えて、山を越えて、また野を越えて、山を越えて、大きなやぶのある所へ出ました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "1d2fdd48b4852679",
+  "text": "するとやぶの中から、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "57aea4bca0064255",
+  "text": "「舌切りすずめ、お宿はここよ。チュウ、チュウ、チュウ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "6ba734a815fc3f07",
+  "text": "「おお、おお、ぶじでいたかい。あんまりお前がこいしいので、たずねて来ましたよ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "8cbc43ee907d097a",
+  "text": "「まあ、それはそれは、ありがとうございました。さあ、どうぞこちらへ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "dd96a9d3fe0d6090",
+  "text": "「まあ、おじいさん、よくいらっしゃいました。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "4124ff90e646e2b2",
+  "text": "「舌切りすずめ、お宿はどこだ、チュウ、チュウ、チュウ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "b380569328ea65e4",
+  "text": "こう言ってすずめはおじいさんの手をとって、うちの中へ案内しました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "45f83c9adc3dc562",
+  "text": "すずめはおじいさんの前に手をついて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "9f7bfa149390f04c",
+  "text": "という声が聞こえました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "4511f98e2f8d2d59",
+  "text": "おじいさんは喜んで、声のする方へ歩いていきますと、やがてやぶの陰にかわいらしい赤いおうちが見えて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "ef49ef8ece12401f",
+  "text": "舌を切られたすずめが門をあけて、お迎えに出ていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "447cfe79816d0b79",
+  "text": "「おじいさん、だまってだいじなのりをなめて、申しわけがございませんでした。それをおおこりもなさらずに、ようこそたずねて下さいました。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "90573747fefaf899",
+  "text": "と言いますと、おじいさんも、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "2e76fe9b4cbb8eb6",
+  "text": "すずめはきょうだいやお友だちのすずめを残らず集めて、おじいさんのすきなものをたくさんごちそうをして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "c0781d370e3038b1",
+  "text": "おもしろい歌に合わせて、みんなですずめ踊りを踊って見せました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-11": {
+  "file": "s2-11.mp3",
+  "hash": "1dd59e973ac8b96f",
+  "text": "おじいさんはたいそうよろこんで、うちへ帰るのも忘れていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-12": {
+  "file": "s2-12.mp3",
+  "hash": "3732447cf8bd8e2c",
+  "text": "そのうちにだんだん暗くなってきたものですから、おじいさんは、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "8125c834f2166708",
+  "text": "「何の、わたしがいなかったばかりに、とんだかわいそうなことをしました。でもこうしてまた会われたので、ほんとうにうれしいよ。」と言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-13": {
+  "file": "s2-13.mp3",
+  "hash": "193661547fe48b9c",
+  "text": "「今日はお陰で一日おもしろかった。日の暮れないうちに、どれ、おいとまとしましょう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-14": {
+  "file": "s2-14.mp3",
+  "hash": "776b48ec6c7d7cf3",
+  "text": "と言って、立ちかけました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-17": {
+  "file": "s2-17.mp3",
+  "hash": "a22d162fbb96e865",
+  "text": "「せっかくだが、おばあさんも待っているだろうから、今日は帰ることにしましょう。またたびたび来ますよ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-18": {
+  "file": "s2-18.mp3",
+  "hash": "6c0f26ff25952072",
+  "text": "「それは残念でございますこと、ではおみやげをさし上げますから、しばらくお待ち下さいまし。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-16": {
+  "file": "s2-16.mp3",
+  "hash": "a956e37300187fb7",
+  "text": "と言って、みんなで引きとめました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "c464c0c3d24433c9",
+  "text": "と言って、すずめは奥からつづらを二つ持ってきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "a4cc913ef464fabb",
+  "text": "そして、「おじいさん、重いつづらに、軽いつづらです。どちらでもよろしい方をお持ち下さい。」と言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-15": {
+  "file": "s2-15.mp3",
+  "hash": "3c6894f3f968a8d6",
+  "text": "すずめは、「まあ、こんなむさくるしいところですけれど、今夜はここへとまっていらっしゃいましな。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "422b22609fe93fc7",
+  "text": "こう言っておじいさんは、軽いつづらを背負わせてもらって、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "e5bceecd87d22883",
+  "text": "だがわたしは年をとっているし、道も遠いから、軽い方をもらっていくことにしますよ。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-08": {
+  "file": "s3-08.mp3",
+  "hash": "0f1af9448b083710",
+  "text": "と言って、すずめは門口までおじいさんを送って出ました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "386b43130babc509",
+  "text": "「お待ち申しております。どうか気をつけてお帰り下さいまし。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "7b0419ab4b2be43d",
+  "text": "雨がふらないうちに、帰りましょう。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "aca3c1006cd5bb90",
+  "text": "「どうもごちそうになった上、おみやげまでもらってはすまないが、せっかくだからもらって帰りましょう。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "391458db0135b098",
+  "text": "あしたから毎朝走ることにしました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "e6988883aa3b2f32",
+  "text": "今日はタクシーで帰ることにします。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "bc3e86e249713423",
+  "text": "「じゃあ、さようなら。また来ますよ。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "c07d2ad6070ac48d",
+  "text": "忘れないうちに、メモしておきます。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:案内": {
+  "file": "v-98e3d671f908.mp3",
+  "hash": "b519147b5adf5e18",
+  "text": "あんない",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:集める": {
+  "file": "v-12fe95adcd12.mp3",
+  "hash": "79164f088be69ce0",
+  "text": "あつめる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:ごちそう": {
+  "file": "v-6bf9ef2143b9.mp3",
+  "hash": "4a2a36f6085fe739",
+  "text": "ごちそう",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:踊る": {
+  "file": "v-1812d850e1b4.mp3",
+  "hash": "9ea9f8bf7322acbb",
+  "text": "おどる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:暗い": {
+  "file": "v-99724154103a.mp3",
+  "hash": "7d1c31db0b6b5aab",
+  "text": "くらい",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:引きとめる": {
+  "file": "v-f1ed6b98394f.mp3",
+  "hash": "a36e6b7e48ffbb0b",
+  "text": "ひきとめる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:残念": {
+  "file": "v-03a292f24e1f.mp3",
+  "hash": "3e52ec91b1c3d422",
+  "text": "ざんねん",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:つづら": {
+  "file": "v-e3a385f8be13.mp3",
+  "hash": "c67d0b3f8ef065d4",
+  "text": "つづら",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}
