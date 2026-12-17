@@ -1,0 +1,44 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "e6669f3b643c0c3e",
+  "text": "すずめのお宿でごちそうになったおじいさんは、おみやげに軽いつづらをもらって帰りました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "7f70cef466e8b772",
+  "text": "日が暮れてもおじいさんがなかなかもどらないので、おばあさんは、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "a6d06d133439facd",
+  "text": "「どこへ出かけたのだろう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "62763540ea9bf2c6",
+  "text": "とぶつぶつ言っているところへ、おみやげのつづらを背負って、おじいさんが帰って来ました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "d46f66ff28d51aa3",
+  "text": "「おじいさん、今ごろまでどこになにをしていたんですね。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "fa0d6968c8cb54a3",
+  "text": "「まあ、そんなにおおこりでないよ。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}

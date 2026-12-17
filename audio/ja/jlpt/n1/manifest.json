@@ -1867,5 +1867,341 @@
   "text": "けつだん",
   "voice": "Schedar",
   "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:月賦": {
+  "file": "v-aef271c04d16.mp3",
+  "hash": "793ce5cc86a2381e",
+  "text": "げっぷ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:欠乏": {
+  "file": "v-dd53ab4e96d7.mp3",
+  "hash": "43d242e0df93751f",
+  "text": "けつぼう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:蹴飛ばす": {
+  "file": "v-15cf22ce675a.mp3",
+  "hash": "9396a3b7c67dd644",
+  "text": "けとばす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:けなす": {
+  "file": "v-47f6bdc4bc99.mp3",
+  "hash": "743fba6e09494c3a",
+  "text": "けなす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:煙たい": {
+  "file": "v-790b7dab975f.mp3",
+  "hash": "485e1737f7a6a67b",
+  "text": "けむたい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:煙る": {
+  "file": "v-8111230bba22.mp3",
+  "hash": "839f492f8456d784",
+  "text": "けむる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:家来": {
+  "file": "v-7b91882ccd57.mp3",
+  "hash": "99cb002b4a6bf58e",
+  "text": "けらい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:下痢": {
+  "file": "v-b55c62a79068.mp3",
+  "hash": "bf8b91e3fd06641e",
+  "text": "げり",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:権威": {
+  "file": "v-da9655beb50e.mp3",
+  "hash": "48f64bfd0bb391eb",
+  "text": "けんい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:兼業": {
+  "file": "v-7942c7c02a7d.mp3",
+  "hash": "d6f72fa76d0f271f",
+  "text": "けんぎょう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:原形": {
+  "file": "v-78d894f97f7d.mp3",
+  "hash": "7f131b1b8008fc43",
+  "text": "げんけい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:原型": {
+  "file": "v-4cab495f7215.mp3",
+  "hash": "7f131b1b8008fc43",
+  "text": "げんけい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:権限": {
+  "file": "v-bc6a0b90f412.mp3",
+  "hash": "60d4d107a0173ede",
+  "text": "けんげん",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:現行": {
+  "file": "v-783529b34c71.mp3",
+  "hash": "999ef2d299a50381",
+  "text": "げんこう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:健在": {
+  "file": "v-1d3f48d25900.mp3",
+  "hash": "d069debc78478e0e",
+  "text": "けんざい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:原作": {
+  "file": "v-46bd79eea6d9.mp3",
+  "hash": "5a82e72218e97f6c",
+  "text": "げんさく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:検事": {
+  "file": "v-92fccd8c440c.mp3",
+  "hash": "1329f5ae3ffdffe9",
+  "text": "けんじ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:原子": {
+  "file": "v-66669ab5ada2.mp3",
+  "hash": "2684879b1670a734",
+  "text": "げんし",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:元首": {
+  "file": "v-4b6d807f91d6.mp3",
+  "hash": "d0334a2f52907145",
+  "text": "げんしゅ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:原書": {
+  "file": "v-6b0bdbe43665.mp3",
+  "hash": "24ab243ad5288100",
+  "text": "げんしょ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:懸賞": {
+  "file": "v-f41900085d55.mp3",
+  "hash": "28c36f5bf62b67d8",
+  "text": "けんしょう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:健全": {
+  "file": "v-824ca094a38d.mp3",
+  "hash": "7b229631d71a254a",
+  "text": "けんぜん",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:元素": {
+  "file": "v-90056efb7479.mp3",
+  "hash": "3f021e6101fa9730",
+  "text": "げんそ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:同調": {
+  "file": "v-ff67b7c7a2ec.mp3",
+  "hash": "a9a0de0f067efe7f",
+  "text": "どうちょう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:到底": {
+  "file": "v-c20e7fe1205b.mp3",
+  "hash": "8aab4fbdfcf08b8f",
+  "text": "とうてい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:動的": {
+  "file": "v-39864cce5c8f.mp3",
+  "hash": "a6e5462bcc5dd377",
+  "text": "どうてき",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:尊い": {
+  "file": "v-8efbd2cba2b7.mp3",
+  "hash": "8f36a598b87906cf",
+  "text": "とうとい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:貴い": {
+  "file": "v-5e65829c32c0.mp3",
+  "hash": "8f36a598b87906cf",
+  "text": "とうとい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:同等": {
+  "file": "v-d472df2a39a4.mp3",
+  "hash": "747654fd52a0dc88",
+  "text": "どうとう",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:堂々": {
+  "file": "v-0c8486d07156.mp3",
+  "hash": "23e92f9f249816d2",
+  "text": "どうどう",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:尊ぶ": {
+  "file": "v-52aeaf476149.mp3",
+  "hash": "dcdcfa3fe56bb691",
+  "text": "とうとぶ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:どうにか": {
+  "file": "v-1163e335aca0.mp3",
+  "hash": "eb31d95d5c5a74c1",
+  "text": "どうにか",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:投入": {
+  "file": "v-26d57d21539b.mp3",
+  "hash": "cb5f24c668181173",
+  "text": "とうにゅう",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:導入": {
+  "file": "v-57cb60384df2.mp3",
+  "hash": "babccd228bf9c945",
+  "text": "どうにゅう",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:当人": {
+  "file": "v-689bf898c386.mp3",
+  "hash": "7d5b19cc26c54f48",
+  "text": "とうにん",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:同封": {
+  "file": "v-2cf82a517bf6.mp3",
+  "hash": "17c0d7224f500a22",
+  "text": "どうふう",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:逃亡": {
+  "file": "v-071b90111dd2.mp3",
+  "hash": "7035db953bf3f464",
+  "text": "とうぼう",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:冬眠": {
+  "file": "v-45fd93e2f8a6.mp3",
+  "hash": "c6b99d48110a8666",
+  "text": "とうみん",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:同盟": {
+  "file": "v-e2ad444951e0.mp3",
+  "hash": "a57b26be256448c4",
+  "text": "どうめい",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:どうやら": {
+  "file": "v-bcba58d1df6d.mp3",
+  "hash": "8628d97c6488ab4a",
+  "text": "どうやら",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:動力": {
+  "file": "v-c07e7810b3a8.mp3",
+  "hash": "a63f31e1b0dea527",
+  "text": "どうりょく",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:登録": {
+  "file": "v-45d6e441373c.mp3",
+  "hash": "34e452d64c29fc58",
+  "text": "とうろく",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:討論": {
+  "file": "v-532efb5dcc04.mp3",
+  "hash": "304f60ec59f52765",
+  "text": "とうろん",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:遠ざかる": {
+  "file": "v-d99b2b972511.mp3",
+  "hash": "bac8cc5621b2fb7f",
+  "text": "とおざかる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:遠回り": {
+  "file": "v-5c2d206c6af5.mp3",
+  "hash": "80ffe7cf9d3852a8",
+  "text": "とおまわり",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:トーン": {
+  "file": "v-403fcf962a51.mp3",
+  "hash": "e534333087f62738",
+  "text": "トーン",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:とかく": {
+  "file": "v-01248671aa04.mp3",
+  "hash": "5cf0ecfa9e8e8dbe",
+  "text": "とかく",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:とがめる": {
+  "file": "v-08f666231720.mp3",
+  "hash": "9e15e041573db75b",
+  "text": "とがめる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
  }
 }

@@ -341,5 +341,75 @@
   "text": "つづら",
   "voice": "Schedar",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:心配": {
+  "file": "v-c075e34140b8.mp3",
+  "hash": "ed057d95eb6d427e",
+  "text": "しんぱい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:あくる日": {
+  "file": "v-4e6c8e27899b.mp3",
+  "hash": "4e0e85db78d2fe59",
+  "text": "あくるひ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:宿": {
+  "file": "v-de314a3ed6da.mp3",
+  "hash": "415d13c720598425",
+  "text": "やど",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:越える": {
+  "file": "v-b415e2697d88.mp3",
+  "hash": "a146ea879fdf2f14",
+  "text": "こえる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:やぶ": {
+  "file": "v-b8ef7d726f21.mp3",
+  "hash": "23a85486c393e771",
+  "text": "やぶ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:喜ぶ": {
+  "file": "v-fef27688ffe2.mp3",
+  "hash": "e984ff3cf3234af8",
+  "text": "よろこぶ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:無事": {
+  "file": "v-fa4150a13963.mp3",
+  "hash": "2f509b7e1e9ddb1d",
+  "text": "ぶじ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:恋しい": {
+  "file": "v-cdedc77be4bb.mp3",
+  "hash": "86a5d705563699e2",
+  "text": "こいしい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:重い": {
+  "file": "v-e63dfa248e48.mp3",
+  "hash": "a5848f6f92530272",
+  "text": "おもい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:送る": {
+  "file": "v-490d7af4bd5c.mp3",
+  "hash": "b24202c170ad4352",
+  "text": "おくる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
  }
 }
