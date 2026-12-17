@@ -1,0 +1,317 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "9d16abad3cee825a",
+  "text": "おばあさんは重いつづらをもらうために、夜の道をすずめのお宿へ出かけました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "809a77eda700e4fa",
+  "text": "そしてやさしく、「まあ、おばあさんでしたか。よくいらっしゃいました。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "992ada584340dfa0",
+  "text": "と言って、うちの中へ案内をしました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "048fcaddb0aba071",
+  "text": "そして、「さあ、どうぞお上がり下さいまし。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "32823f8f0d979339",
+  "text": "とおばあさんの手を取っておざしきへ上げようとしましたが、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "9bebdf449b0327c1",
+  "text": "おばあさんは何だかせわしそうにきょときょと見まわしてばかりいて、おちついて座ろうともしませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "1ab2896f8e95a997",
+  "text": "「いいえ、お前さんのぶじな顔を見ればそれで用はすんだのだから、もうかまっておくれでない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "b3d4c2cad8867565",
+  "text": "それよりか早くおみやげをもらって、おいとましましょう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "a2da84e243af99a4",
+  "text": "いきなりおみやげのさいそくをされたので、すずめはまあ欲の深いおばあさんだとあきれてしまいましたが、おばあさんはへいきな顔で、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "f6adbe966fadd922",
+  "text": "「さあ、早くして下さいよ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-11": {
+  "file": "s1-11.mp3",
+  "hash": "6f9b26cbbd993f8a",
+  "text": "と、じれったそうに言うものですから、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "1b2c923224349753",
+  "text": "おばあさんは「しめた。」と思って、声のする方へ歩いて行きますと、舌を切られたすずめがこんども門をあけて出てきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-12": {
+  "file": "s1-12.mp3",
+  "hash": "4b773a31e2757e2b",
+  "text": "「はい、はい、それではしばらくお待ち下さいまし。今おみやげを持ってまいりますから。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-13": {
+  "file": "s1-13.mp3",
+  "hash": "c7b685f419e07ad1",
+  "text": "と言って、奥からつづらを二つ出してきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-16": {
+  "file": "s1-16.mp3",
+  "hash": "37c41163d7e76527",
+  "text": "と言うなりおばあさんは、重いつづらを背中にしょい上げてあいさつもそこそこに出ていきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "ad268c21198dc9a9",
+  "text": "おばあさんは重いつづらを首尾よくもらったものの、それでなくっても重いつづらが、背負って歩いて行くうちにどんどん、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "2560a6f324c68a9f",
+  "text": "どんどん重くなって、さすがに強情なおばあさんも、もう肩が抜けて腰の骨が折れそうになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "d69af0d94af778f3",
+  "text": "それでも、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-14": {
+  "file": "s1-14.mp3",
+  "hash": "ef681cc247467fa6",
+  "text": "「さあ、それでは重い方と軽い方と二つありますから、どちらでもよろしい方をお持ち下さい。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "f2707005d550e970",
+  "text": "「重いだけに宝がよけい入っているのだから、ほんとうに楽しみだ。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "f2d6ae498a6d7589",
+  "text": "いったいどんなものが入っているのだろう。ここらでちょいと一休みして、ためしに少しあけてみよう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-15": {
+  "file": "s1-15.mp3",
+  "hash": "3b9b165f0efc1d99",
+  "text": "「それはむろん、重い方をもらっていきますよ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "4ec9df5314ec88a3",
+  "text": "「この欲ばりばばあめ。」と言いながら、こわい目をしてにらめつけるやら、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "fdee65bcb40596da",
+  "text": "こう独り言を言いながら、道ばたの石の上に「どっこいしょ。」と腰をかけて、つづらを下ろして、急いでふたをあけてみました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "d535aa6a24b9486e",
+  "text": "するとどうでしょう、中を目のくらむような金銀さんごと思いの外、みつ目小僧だの、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "095335e8fd293520",
+  "text": "一つ目小僧だの、がま入道だの、いろいろなお化けがにょろにょろ、にょろにょろ飛び出して、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "80562c9fbb4eb101",
+  "text": "気味の悪い舌を出して顔をなめるやらするので、もうおばあさんは生きた空はありませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-11": {
+  "file": "s2-11.mp3",
+  "hash": "bf84ca888eb3dbfa",
+  "text": "「たいへんだ、たいへんだ。助けてくれ。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "736ea8675376cf92",
+  "text": "「どうした、どうした。」と言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "fd61ac4de120bcb2",
+  "text": "おばあさんはこれこれの目にあったと話して、「ああもう、こりごりだ。」と言いますと、おじいさんは気の毒そうに、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "581c6bff6c04ad73",
+  "text": "チケットは買ったものの、行く時間がありません。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "e9e7d3bfd221de68",
+  "text": "「やれやれ、それはひどい目にあったな。だからあんまりむじひなことをしたり、あんまり欲ばったりするものではない。」と言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "fba16c6d24a2d7c8",
+  "text": "にほん語を習ったものの、まだうまく話せません。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "153e068df4645002",
+  "text": "有名な店だけに、いつもこんでいます。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "b119ad9f94de7942",
+  "text": "楽しみにしていただけに、中止になって残念です。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-12": {
+  "file": "s2-12.mp3",
+  "hash": "b75b3aa3d1cf2232",
+  "text": "とおばあさんは金切りごえを上げて、一生懸命逃げ出しました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "e1b0124545b984f3",
+  "text": "そしてやっとのことで、半分死んだようにまっ青になって、うちの中にかけ込みますと、おじいさんはびっくりして、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:楽しみ": {
+  "file": "v-9359f7b6c00b.mp3",
+  "hash": "6857ff2c6d51d496",
+  "text": "たのしみ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:一休み": {
+  "file": "v-b74278a46420.mp3",
+  "hash": "ca36fe7d6aef032a",
+  "text": "ひとやすみ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:独り言": {
+  "file": "v-4518df20b45d.mp3",
+  "hash": "6fdce133126ead46",
+  "text": "ひとりごと",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:急ぐ": {
+  "file": "v-ad8b0a9a5680.mp3",
+  "hash": "5e04f88d08127625",
+  "text": "いそぐ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:お化け": {
+  "file": "v-5343508b69f3.mp3",
+  "hash": "58f1bc767686ce20",
+  "text": "おばけ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:気味が悪い": {
+  "file": "v-3b248d465825.mp3",
+  "hash": "1ba8935cc8ce8289",
+  "text": "きみがわるい",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:助ける": {
+  "file": "v-91b2756abe89.mp3",
+  "hash": "55b06ef7b6db42f2",
+  "text": "たすける",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:逃げる": {
+  "file": "v-b85068e08728.mp3",
+  "hash": "aa881c9f5bdb9946",
+  "text": "にげる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}

@@ -40,5 +40,292 @@
   "text": "「まあ、そんなにおおこりでないよ。",
   "voice": "Sulafat",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "0682125fe107d1c8",
+  "text": "今日はすずめのお宿へたずねて行って、たくさんごちそうになったり、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "4165e694c46157fd",
+  "text": "すずめ踊りを見せてもらったりした上に、このとおりりっぱなおみやげをもらって来たのだよ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "4af369a0e05e9b20",
+  "text": "こう言ってつづらを下ろすと、おばあさんは急ににこにこしながら、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "58cefd93d0c5a4a6",
+  "text": "「まあ、それはようございましたねえ。いったいなにが入っているのでしょう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "536fcc205c5e635f",
+  "text": "と言って、さっそくつづらのふたをあけますと、中から目のさめるような金銀さんごや、ほうじゅの玉が出てきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "765c4424d8607ba1",
+  "text": "それを見るとおじいさんは、とくいらしい顔をして言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "2f9952a80dd1936a",
+  "text": "「なにね、すずめは重いつづらと軽いつづらと二つ出して、どちらがいいというから、わたしは年はとっているし、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "3efc3904c4d2f115",
+  "text": "道も遠いから、軽いつづらにしようといってもらってきたのだが、こんなにいいものが入っていようとは思わなかった。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "0c75d2921c8baa14",
+  "text": "「ばかなおじいさん。なぜ重い方をもらってこなかったのです。その方がきっとたくさん、いいものが入っていたでしょうに。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "79a793a4b8760c3d",
+  "text": "するとおばあさんは急にまたふくれっ面をして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "359936a6944ca9e1",
+  "text": "「まあ、そう欲ばるものではないよ。これだけいいものが入っていれば、たくさんではないか。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "67154384487625b9",
+  "text": "「どうしてたくさんなものですか。よしよし、これから行って、わたしが重いつづらの方ももらってきます。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "900e97ee44cba017",
+  "text": "と言って、おじいさんが止めるのも聞かず、あくる日の朝になるまで待たれないで、すぐにうちをとび出しました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "7e278ad9dba19b21",
+  "text": "もう外はまっ暗になっていましたが、おばあさんは欲ばった一心でむちゃくちゃにつえをつき立てながら、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "57aa36a963633f98",
+  "text": "と言い言いたずねて行きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "feeb02e04ce07954",
+  "text": "野を越え、山を越えて、また野を越えて、山を越えて、大きな竹やぶのある所へ来ますと、やぶの中から、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "34de282e16666759",
+  "text": "「舌切りすずめ、お宿はここよ。チュウ、チュウ、チュウ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "fea0ac2004d2fd39",
+  "text": "という声がしました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "b9b4551a047b6caa",
+  "text": "人の悪口を言うものではありません。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "50453fda8a272bd2",
+  "text": "夜おそくに電話するものではないよ。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "27fce1b2b3bd4b0b",
+  "text": "こんなに雪がふるとは思わなかった。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "597df5affc9a9084",
+  "text": "「舌切りすずめ、お宿はどこだ、チュウ、チュウ、チュウ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:ふくれっ面": {
+  "file": "v-31917ac0bc05.mp3",
+  "hash": "38033c0a90aa9ba5",
+  "text": "ふくれっつら",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:ばか": {
+  "file": "v-45735e83c6d9.mp3",
+  "hash": "74803341d82a39c2",
+  "text": "ばか",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:欲ばる": {
+  "file": "v-57becb6075a6.mp3",
+  "hash": "f169c6657e4f2d0a",
+  "text": "よくばる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:止める": {
+  "file": "v-ecc0d62bfc48.mp3",
+  "hash": "304c5e07b1928411",
+  "text": "とめる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:飛び出す": {
+  "file": "v-5877459216b4.mp3",
+  "hash": "214f1db9b8f9bdc9",
+  "text": "とびだす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:外": {
+  "file": "v-90556f898fe6.mp3",
+  "hash": "1846cb21f4685960",
+  "text": "そと",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:真っ暗": {
+  "file": "v-a8ee0225d1a6.mp3",
+  "hash": "b450b5e32ed66141",
+  "text": "まっくら",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:一心": {
+  "file": "v-06bf399ae2ef.mp3",
+  "hash": "48411e7661cb4bfc",
+  "text": "いっしん",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:むちゃくちゃ": {
+  "file": "v-f59c345898aa.mp3",
+  "hash": "a8f0a541353521ad",
+  "text": "むちゃくちゃ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:竹やぶ": {
+  "file": "v-ff84f7c6c8f2.mp3",
+  "hash": "c05ccfa67921b78c",
+  "text": "たけやぶ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "a6b6b436974cb277",
+  "text": "あの人が先生だとは思わなかった。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:ぶつぶつ": {
+  "file": "v-ff755aafc0c9.mp3",
+  "hash": "2773a708a985e4fe",
+  "text": "ぶつぶつ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:怒る": {
+  "file": "v-ea8b53a6fd0d.mp3",
+  "hash": "e2e0fa223a861698",
+  "text": "おこる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:下ろす": {
+  "file": "v-8cb89dee0069.mp3",
+  "hash": "bc33e6feeabd1ac5",
+  "text": "おろす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:急に": {
+  "file": "v-7a5491fb371b.mp3",
+  "hash": "5652355bae20fbb8",
+  "text": "きゅうに",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:にこにこ": {
+  "file": "v-f98099189511.mp3",
+  "hash": "d077397fc5aacb7c",
+  "text": "にこにこ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:ふた": {
+  "file": "v-c1091c82d304.mp3",
+  "hash": "c7ded759ec408e91",
+  "text": "ふた",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:金銀": {
+  "file": "v-35eda31d2ff5.mp3",
+  "hash": "f73b5b9e75b23473",
+  "text": "きんぎん",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:得意": {
+  "file": "v-3d0255944c75.mp3",
+  "hash": "d1ba2898aa2dc965",
+  "text": "とくい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
  }
 }
