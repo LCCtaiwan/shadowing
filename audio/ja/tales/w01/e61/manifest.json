@@ -1,0 +1,366 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "6280fcab6f06607f",
+  "text": "むかし、金太郎という強い子供がありました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "1568ed60fb56a8d3",
+  "text": "むかし、金太郎という強い子供がありました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "9255c4a1b4eb95af",
+  "text": "さがみのくに足柄山の山奥に生まれて、おかあさんの山うばといっしょにくらしていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "59a2d9c84a4750fe",
+  "text": "金太郎は生まれた時からそれはそれは力が強くって、もう七つやっつのころには、石臼やもみぬかの俵ぐらい、へいきで持ち上げました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "2022d3627a7148b7",
+  "text": "大抵の大人を相手にすもうを取っても負けませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "107e6118fe5554fc",
+  "text": "近所にもう相手がなくなると、つまらなくなって金太郎は、一日森の中をかけまわりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "3c71b974e899465e",
+  "text": "そしておかあさんにもらった大きなまさかりをかついで歩いて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "94775ae3d12270f2",
+  "text": "やたらに大きな杉の木や松の木をきり倒しては、きこりのまねをしておもしろがっていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "5f5efe8dca71b86a",
+  "text": "ある日森の奥のずっと奥に入って、いつものように大きな木を切っていますと、のっそり大きな熊が出て来ました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "4adbb82e267cc7f5",
+  "text": "熊は目を光らせながら、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "3afb856de42b60b9",
+  "text": "「だれだ、おれの森をあらすのは。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "48919fbb3f35705b",
+  "text": "と言って、とびかかって来ました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "7377d4319b6c0445",
+  "text": "すると金太郎は、「何だ、熊のくせに。金太郎を知らないか。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-11": {
+  "file": "s2-11.mp3",
+  "hash": "b5ca850af1284d90",
+  "text": "金太郎は、「よし、よし。」とうなずいて、みんな家来にしてやりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "5fda051f12403826",
+  "text": "「金太郎さん、どうぞわたくしも御家来にして下さい。」と言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "f8b48201ddab40ca",
+  "text": "それからは金太郎は、毎朝おかあさんにたくさんおむすびをこしらえて頂いて、森の中へ出かけて行きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "99e1b15cd4234644",
+  "text": "金太郎が口笛を吹いて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "cf8c5078bc8a67ca",
+  "text": "と言いながら、まさかりをほうり出して、いきなり熊に組みつきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "04af73d47c1cab82",
+  "text": "そして足がらをかけて、どしんとじびたに投げつけました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "f608562acf3ef330",
+  "text": "熊はへいこうして、両手をついてあやまって、金太郎の家来になりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "9a375c090ee8ab45",
+  "text": "森の中で大将ぶんの熊がへいこうして金太郎の家来になったのを見て、そのあとからうさぎだの、猿だの、鹿だのがぞろぞろついて来て、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "e811b34c084cfdc2",
+  "text": "「さあ、みんな来い。みんな来い。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "4d78664417b21309",
+  "text": "と呼びますと、熊をかしらに、鹿や猿やうさぎがのそのそ出て来ました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "a228518c10fc82e7",
+  "text": "金太郎はこの家来たちをお供に連れて、一日やまの中を歩きまわりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "4d918e757d85f5b6",
+  "text": "ある日ほうぼう歩いて、やがてやわらかな草の生えている所へ来ますと、みんなは足を出してそこへごろごろ寝ころびました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "62c9199406dd2c30",
+  "text": "日がいい心持ちそうに当たっていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-08": {
+  "file": "s3-08.mp3",
+  "hash": "62ebada9a3c15463",
+  "text": "金太郎が、「さあ、みんなすもうを取れ。ごほうびにはこのおむすびをやるぞ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-09": {
+  "file": "s3-09.mp3",
+  "hash": "ac64d67efad42688",
+  "text": "と言いますと、熊がむくむくした手で地を掘って、土俵をこしらえました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "60e0a4b754681863",
+  "text": "子供のくせに、なまいきだ。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "fdd122b34939b7fc",
+  "text": "知っているくせに、教えてくれない。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "0c10fc29589bae78",
+  "text": "手紙を書いては消し、書いては消しました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "38c8eb6b54af5d3c",
+  "text": "弟は食べては寝てばかりいます。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:強い": {
+  "file": "v-ec6ad937a9d3.mp3",
+  "hash": "97e6af8b2ff2f4fa",
+  "text": "つよい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:山奥": {
+  "file": "v-269a4fdc5be2.mp3",
+  "hash": "c61cc11df2a14d06",
+  "text": "やまおく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:力": {
+  "file": "v-d010a9f4f15e.mp3",
+  "hash": "0bb68603955f869a",
+  "text": "ちから",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:持ち上げる": {
+  "file": "v-daf732b3c19d.mp3",
+  "hash": "389b9a26f80bfe9e",
+  "text": "もちあげる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:相手": {
+  "file": "v-aeb93a4a61a9.mp3",
+  "hash": "f13107ad19ff9ff7",
+  "text": "あいて",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:負ける": {
+  "file": "v-fa2ab7d16909.mp3",
+  "hash": "faaf47956927a3f6",
+  "text": "まける",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:近所": {
+  "file": "v-401e239d1725.mp3",
+  "hash": "252563901db6060b",
+  "text": "きんじょ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:つまらない": {
+  "file": "v-e16d9b331a76.mp3",
+  "hash": "276fc54a29eed77e",
+  "text": "つまらない",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:まさかり": {
+  "file": "v-42b196c3743a.mp3",
+  "hash": "5b1bf023c767a44c",
+  "text": "まさかり",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:倒す": {
+  "file": "v-82db9a4eaa28.mp3",
+  "hash": "39f121f89dc05242",
+  "text": "たおす",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:まね": {
+  "file": "v-f623a9392e6e.mp3",
+  "hash": "8fcf0553429423d1",
+  "text": "まね",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:熊": {
+  "file": "v-f2cf841c46a5.mp3",
+  "hash": "a5b302f3c23171ca",
+  "text": "くま",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:投げる": {
+  "file": "v-15787e9f6772.mp3",
+  "hash": "981afa8d8b7c4e77",
+  "text": "なげる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:謝る": {
+  "file": "v-f335d3d87dd9.mp3",
+  "hash": "63002e7c7e6378a5",
+  "text": "あやまる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:家来": {
+  "file": "v-7b91882ccd57.mp3",
+  "hash": "99cb002b4a6bf58e",
+  "text": "けらい",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:おむすび": {
+  "file": "v-8a1b27d87c1c.mp3",
+  "hash": "7bc0cfc3ddf7d747",
+  "text": "おむすび",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:吹く": {
+  "file": "v-be1c27091ea3.mp3",
+  "hash": "0e50b58a14bbde44",
+  "text": "ふく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:寝ころぶ": {
+  "file": "v-985b96b43ec5.mp3",
+  "hash": "58a5fec044910efb",
+  "text": "ねころぶ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:掘る": {
+  "file": "v-ef8171dd4e10.mp3",
+  "hash": "f1e71a647d6e6d33",
+  "text": "ほる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:土俵": {
+  "file": "v-10c07e1f10d1.mp3",
+  "hash": "87079cfe354baf77",
+  "text": "どひょう",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ }
+}

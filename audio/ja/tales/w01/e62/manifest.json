@@ -1,0 +1,296 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "22df98a61b7480b8",
+  "text": "金太郎は熊や鹿や猿やうさぎを家来にして、みんなですもうを取ることになりました。",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "94cf1b22e5800f3c",
+  "text": "金太郎は、「おもしろい、おもしろい。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "cb22c3e42ac81bc8",
+  "text": "はじめに猿とうさぎが取り組んで、鹿が行司になりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "097faed69fb311ea",
+  "text": "うさぎが猿のしっぽをつかまえて、土俵の外へ持ち出そうとしますと、猿がくやしがって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "78a7a2f4131bff82",
+  "text": "むちゃくちゃにうさぎの長い耳をつかんでひっぱりましたから、うさぎはいたがって手をはなしました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "8416e72fd740bc33",
+  "text": "それで勝負がつかなくなって、どちらもごほうびがもらえませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "ea6a9b63c4845f51",
+  "text": "こんどはうさぎが行司になって、鹿と熊が取り組みましたが、鹿はすぐつのごと熊にひっくり返されてしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "f8a8a1fc69062c77",
+  "text": "と言って手をたたきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "2da58c5c10c24054",
+  "text": "とうとういちばんおしまいに金太郎が土俵のまん中につっ立って、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "3d149e6a3de126d1",
+  "text": "「さあ、みんなかかって来い。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "9c299d95351bd132",
+  "text": "「何だ。弱虫だなあ。みんないっぺんにかかって来い。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "8ccb171aca3e5927",
+  "text": "「ああ、いたい。ああ、いたい。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "c1f56d2cd6db19ed",
+  "text": "と言いながら、おおでをひろげました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "915daffb6b6e7219",
+  "text": "そこでうさぎと、猿と、鹿と、いちばんおしまいに熊がかかっていきましたが、片っぱしからころころ、ころがされてしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-11": {
+  "file": "s2-11.mp3",
+  "hash": "855c550ad3933068",
+  "text": "とみんな口々に言って、腰をさすったり、肩をもんだりしていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "b4f0f9d47588a0fb",
+  "text": "と金太郎が言いますと、くやしがってうさぎが足を持つやら猿が首に手をかけるやら、大さわぎになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "0db24c4a1a20b460",
+  "text": "そして鹿が腰を押して熊が胸に組みついて、みんな総がかりでうんうんいって、金太郎を倒そうとしましたが、どうしても倒すことができませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "9671e50a152efbbe",
+  "text": "金太郎はおしまいにじれったくなって、からだをひとふりうんと振りますと、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "8c34886d2d667d89",
+  "text": "うさぎも猿も鹿も熊もみんないっぺんにごろごろ、ごろごろ土俵の外にころげ出してしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "411ec3d3b00aa581",
+  "text": "金太郎は、「さあ、おれにまけてかわいそうだから、みんなに分けてやろう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "0d1576efb15652ab",
+  "text": "「ああ、うまかった。さあ、もう帰ろう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "bf693da1698ba707",
+  "text": "と言って、またみんなを連れて帰っていきました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "2c347c8f018b3bfd",
+  "text": "引っこしで、荷物を運ぶやら、そうじをするやら、大変でした。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "efa219cda58d144d",
+  "text": "プレゼントをもらって、うれしいやら、はずかしいやら。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "c408ddad2ff7d39e",
+  "text": "休みの日は本を読んだり、音楽を聞いたりします。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "f8a8dc2273fc05b2",
+  "text": "子供たちは公園で走ったり、歌ったりしました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:行司": {
+  "file": "v-dbbc9f5fb363.mp3",
+  "hash": "7d028dacfeae62a6",
+  "text": "ぎょうじ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:しっぽ": {
+  "file": "v-31031e3b884a.mp3",
+  "hash": "a44a1717ba0b1f3e",
+  "text": "しっぽ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:くやしがる": {
+  "file": "v-ba68fbb1d315.mp3",
+  "hash": "c0849437c7439fd4",
+  "text": "くやしがる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:耳": {
+  "file": "v-90b658e3a036.mp3",
+  "hash": "6c5a04c86898634c",
+  "text": "みみ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:引っぱる": {
+  "file": "v-c677ea393251.mp3",
+  "hash": "117964faad38b4f2",
+  "text": "ひっぱる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:勝負": {
+  "file": "v-2ed81fde40cb.mp3",
+  "hash": "d8ddb18bb834f357",
+  "text": "しょうぶ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:角": {
+  "file": "v-534d83301b38.mp3",
+  "hash": "056d2aa277232377",
+  "text": "つの",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:ひっくり返す": {
+  "file": "v-621262a4571f.mp3",
+  "hash": "cb35c97f15a36ec8",
+  "text": "ひっくりかえす",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:分ける": {
+  "file": "v-ed3b0c872b51.mp3",
+  "hash": "fbcc0618bd0fafd4",
+  "text": "わける",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:並ぶ": {
+  "file": "v-fd5fc50f6983.mp3",
+  "hash": "7d2e4ba4b27a7d10",
+  "text": "ならぶ",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:自分": {
+  "file": "v-4fb4f855c979.mp3",
+  "hash": "05b029f4cf3450f8",
+  "text": "じぶん",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:うまい": {
+  "file": "v-4a64fe922a5a.mp3",
+  "hash": "96fd223f15b851b2",
+  "text": "うまい",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:たたく": {
+  "file": "v-b1715d300f0a.mp3",
+  "hash": "f6fe414b58d705dc",
+  "text": "たたく",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:弱虫": {
+  "file": "v-a0a08b5dc84d.mp3",
+  "hash": "a1015b2a3b92879b",
+  "text": "よわむし",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:首": {
+  "file": "v-c8330e3a115f.mp3",
+  "hash": "b0b148a262b4814e",
+  "text": "くび",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:押す": {
+  "file": "v-e45857cff460.mp3",
+  "hash": "febb120b49c3c0d4",
+  "text": "おす",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}

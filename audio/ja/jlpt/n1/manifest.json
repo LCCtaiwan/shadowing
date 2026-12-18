@@ -2539,5 +2539,117 @@
   "text": "ドライバー",
   "voice": "Schedar",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:ドライブイン": {
+  "file": "v-2cc9ba4548db.mp3",
+  "hash": "862d61488dc23a71",
+  "text": "ドライブイン",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:トラブル": {
+  "file": "v-fd4aea73a0bb.mp3",
+  "hash": "7bcb4577a3eca6d8",
+  "text": "トラブル",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:トランジスター": {
+  "file": "v-d6d7417f4c20.mp3",
+  "hash": "0e0a096a00a6f50f",
+  "text": "トランジスター",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:とりあえず": {
+  "file": "v-8df3f1b2b7e0.mp3",
+  "hash": "c7d37c8ebd186ac2",
+  "text": "とりあえず",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:取り扱い": {
+  "file": "v-61cf9476b215.mp3",
+  "hash": "467d74196ecc8475",
+  "text": "とりあつかい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:取り扱う": {
+  "file": "v-28cde545e4ab.mp3",
+  "hash": "e6b486f684bb163a",
+  "text": "とりあつかう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:鳥居": {
+  "file": "v-9991f998a78d.mp3",
+  "hash": "a5605f1bc8dc185c",
+  "text": "とりい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:取り替え": {
+  "file": "v-1d25dfd82369.mp3",
+  "hash": "ee5470bb558fd4fe",
+  "text": "とりかえ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:取引": {
+  "file": "v-ba52275fcc16.mp3",
+  "hash": "f039048a90c11ffe",
+  "text": "とりひき",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:取り巻く": {
+  "file": "v-1a8bfe44a352.mp3",
+  "hash": "fb216099c483209b",
+  "text": "とりまく",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:取り混ぜる": {
+  "file": "v-6387f8d471c8.mp3",
+  "hash": "c36a1f20d4cb5310",
+  "text": "とりまぜる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:取り戻す": {
+  "file": "v-5966e95a865d.mp3",
+  "hash": "5df0a3c5417e9819",
+  "text": "とりもどす",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:取り寄せる": {
+  "file": "v-4f03a70120c0.mp3",
+  "hash": "b47b1bcfd8cdd1ff",
+  "text": "とりよせる",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:ドリル": {
+  "file": "v-6e4ed951b923.mp3",
+  "hash": "515e1915f0268dc2",
+  "text": "ドリル",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:とろける": {
+  "file": "v-70deecf2b067.mp3",
+  "hash": "da1fb79bdbc17856",
+  "text": "とろける",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:鈍感": {
+  "file": "v-c7e25e4a49a7.mp3",
+  "hash": "f48e5373528c36bb",
+  "text": "どんかん",
+  "voice": "Schedar",
+  "model": "gemini-2.5-flash-preview-tts"
  }
 }

@@ -313,5 +313,82 @@
   "text": "にげる",
   "voice": "Schedar",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "ja:vocab:座る": {
+  "file": "v-37fc2d957713.mp3",
+  "hash": "631a571c51c25f3f",
+  "text": "すわる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:用": {
+  "file": "v-39c8e32e849f.mp3",
+  "hash": "dc9d45b3b20b59b7",
+  "text": "よう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:催促": {
+  "file": "v-10de31224684.mp3",
+  "hash": "5149c6e6175f9eef",
+  "text": "さいそく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:あきれる": {
+  "file": "v-aa94f9c81a73.mp3",
+  "hash": "2caf335119e2d934",
+  "text": "あきれる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:じれったい": {
+  "file": "v-27c79397c99c.mp3",
+  "hash": "6b8b4e3c32739245",
+  "text": "じれったい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:背中": {
+  "file": "v-83f1880492aa.mp3",
+  "hash": "2bee3aaae8bbe9ea",
+  "text": "せなか",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:強情": {
+  "file": "v-2f24de47fc63.mp3",
+  "hash": "537a84f149816bb5",
+  "text": "ごうじょう",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:肩": {
+  "file": "v-4f1a15aa15ed.mp3",
+  "hash": "d8aa236608700690",
+  "text": "かた",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:一生懸命": {
+  "file": "v-1e1d6970b894.mp3",
+  "hash": "507623ff3753056f",
+  "text": "いっしょうけんめい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:気の毒": {
+  "file": "v-33896764ab86.mp3",
+  "hash": "a2ed5202f9fbaf7f",
+  "text": "きのどく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:こりごり": {
+  "file": "v-a2eea8d81a26.mp3",
+  "hash": "222891a4ef767f72",
+  "text": "こりごり",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
  }
 }
