@@ -1,0 +1,408 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "5b40fc085077ffa7",
+  "text": "金太郎は動物たちとすもうを取って、みんなにおむすびを分けてやりました。",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "ff0c642859938921",
+  "text": "帰って行く道々も、森の中でかけっくらをしたり、岩の上で鬼ごっこをしたりして遊び遊び行くうちに、大きな谷川のふちへ出ました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "f04a165a52346629",
+  "text": "水はごうごうと音を立てて、えらい勢いで流れて行きますが、あいにく橋がかかっていませんでした。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "e6bf38acbe9e6fe2",
+  "text": "みんなは、「どうしましょう。あとへ引き返しましょうか。」と言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "9231c94a01ce2323",
+  "text": "と言いながら、そこらを見まわしますと、ちょうど川の岸にふたかかえもあるような大きな杉の木が立っていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "a37e7cc779830174",
+  "text": "金太郎はまさかりをほうり出して、いきなり杉の木に両手をかけました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "05127b3c16d05cd1",
+  "text": "そして二、三度ぐんぐん押したと思うと、めりめりとひどい音がして、木は川の上にどっさりと倒れかかって、りっぱな橋ができました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "e1f1a6892ee5dda7",
+  "text": "金太郎はまたまさかりを肩にかついで、先に立って渡っていきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "09a2a350573cc0b8",
+  "text": "みんなは顔を見合わせて、てんでんに、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "a37b1f0fd757eca6",
+  "text": "「なあにいいよ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "c80f3aaeaf303d1c",
+  "text": "金太郎はひとりへいきな顔をして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-11": {
+  "file": "s1-11.mp3",
+  "hash": "dfe08bea5f63cd7f",
+  "text": "「えらい力だなあ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s1-12": {
+  "file": "s1-12.mp3",
+  "hash": "1253e50ffee19060",
+  "text": "とささやき合いながら、ついて行きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "d931a3608504c526",
+  "text": "その時向こうの岩の上にきこりが一人かくれていて、この様子を見ていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "9ed9db56a6021924",
+  "text": "金太郎がむぞうさに、大きな木をおし倒したのを見て、目をまるくしながら、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "79d3492480f99827",
+  "text": "「どうもふしぎな子供だな。どこの子供だろう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "bb2edc1a518c3ee4",
+  "text": "と独り言を言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "bd31ad2019ebc41a",
+  "text": "そして立ち上がって、そっと金太郎のあとについて行きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "64b6b7849e60fef2",
+  "text": "うさぎや熊に別れると、金太郎は一人で、また身軽にひょいひょいと谷を渡ったり、崖を伝わったりして、深い深い山奥のいっ軒家に入っていきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "7f7b4885d8964237",
+  "text": "そこいらには白い雲がわき出していました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "8fd34b4901ac3bef",
+  "text": "きこりはそのあとからやっと木の根をよじたり、岩角につかまったりして、ついて行きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "8ddb065beef4c9ac",
+  "text": "やっとうちの前まで来て、きこりが中をのぞきますと、金太郎はいろりの前に座って、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "74ae5e15d545d21b",
+  "text": "おかあさんの山うばに、熊や鹿とすもうを取った話をせっせとしていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-11": {
+  "file": "s2-11.mp3",
+  "hash": "ae7e8f577e3196d0",
+  "text": "おかあさんもおもしろそうに、にこにこ笑って聞いていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "20c60d1f4db6b3fb",
+  "text": "その時きこりは出しぬけに窓から首をぬっと出して、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "e9353ca6df29e5ad",
+  "text": "「これこれ、坊や。こんどはおじさんとすもうを取ろう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "5a10f868b68a70c1",
+  "text": "と言いながら、のこのこ入って行きました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "e9acf8d644cf30d4",
+  "text": "そしていきなり金太郎の前に毛むくじゃらな手を出しました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "4bfb7ba21ddc93ac",
+  "text": "山うばは「おや。」といってふしぎそうな顔つきをしましたけれど、金太郎はおもしろがって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "5d23839bca2260cb",
+  "text": "と、すぐむくむく肥ったかわいらしい手を出しました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-08": {
+  "file": "s3-08.mp3",
+  "hash": "d856f292ef134591",
+  "text": "そこで二人はしばらく真っ赤な顔をして押し合いました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-09": {
+  "file": "s3-09.mp3",
+  "hash": "8d4b34db781f81c9",
+  "text": "そのうちきこりはふいと、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "8d66eb20ae71c854",
+  "text": "空が暗くなったと思うと、雨がふり出した。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "ad4b69b39e17e901",
+  "text": "弟は帰って来たと思うと、すぐに出かけた。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "c7ac6b29f8b0b255",
+  "text": "この魚は二メートルもあります。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "5830a3a9547768fc",
+  "text": "駅まで十キロもあるよ。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:谷川": {
+  "file": "v-c54fc8113f0e.mp3",
+  "hash": "943a5b84bebc6690",
+  "text": "たにがわ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:鬼ごっこ": {
+  "file": "v-af881fc2348c.mp3",
+  "hash": "44ede02324797205",
+  "text": "おにごっこ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:勢い": {
+  "file": "v-38ad5c86dd1e.mp3",
+  "hash": "99466f0282d665a1",
+  "text": "いきおい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:流れる": {
+  "file": "v-fe6de78cf5f6.mp3",
+  "hash": "0be44eefb4922c5f",
+  "text": "ながれる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:あいにく": {
+  "file": "v-85fea44ba05b.mp3",
+  "hash": "11295e93a88c90d9",
+  "text": "あいにく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:橋": {
+  "file": "v-b5046d7032e7.mp3",
+  "hash": "b9af387e81e1c2e8",
+  "text": "はし",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:引き返す": {
+  "file": "v-46f0b2cb9937.mp3",
+  "hash": "3023090c35b95331",
+  "text": "ひきかえす",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:岸": {
+  "file": "v-9eaaf6b88347.mp3",
+  "hash": "4c5ab0befbba62d1",
+  "text": "きし",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "ffec4be034993a5c",
+  "text": "「ああ、取ろう。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-10": {
+  "file": "s3-10.mp3",
+  "hash": "0d71fd00e0e37cc2",
+  "text": "「もう止そう。勝負がつかない。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s3-11": {
+  "file": "s3-11.mp3",
+  "hash": "7ea0d713d4045927",
+  "text": "と言って、手を引っ込めてしまいました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:渡る": {
+  "file": "v-9b445acfde8b.mp3",
+  "hash": "59fdad64f822e3c7",
+  "text": "わたる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:見合わせる": {
+  "file": "v-e076172e7100.mp3",
+  "hash": "4b1feb213487fa79",
+  "text": "みあわせる",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:ささやく": {
+  "file": "v-c00e50789275.mp3",
+  "hash": "77eef90b62a29a11",
+  "text": "ささやく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:様子": {
+  "file": "v-fb7e321824e7.mp3",
+  "hash": "f2d4b957a64c43aa",
+  "text": "ようす",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:不思議": {
+  "file": "v-051e3ea21656.mp3",
+  "hash": "5dbbb6a57eba1e68",
+  "text": "ふしぎ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:そっと": {
+  "file": "v-60040d9440f2.mp3",
+  "hash": "e801e8da862b428e",
+  "text": "そっと",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:崖": {
+  "file": "v-8e1606d235b4.mp3",
+  "hash": "a98620c437fd6546",
+  "text": "がけ",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:雲": {
+  "file": "v-969bfa86fd73.mp3",
+  "hash": "b6a5efb1a73c1ff7",
+  "text": "くも",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:のぞく": {
+  "file": "v-ef39d5fcd11a.mp3",
+  "hash": "e4edc096df957675",
+  "text": "のぞく",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:いろり": {
+  "file": "v-234930dc8bf9.mp3",
+  "hash": "a4f49f2e511e29b2",
+  "text": "いろり",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "ja:vocab:真っ赤": {
+  "file": "v-7b7942dd8343.mp3",
+  "hash": "c6cac31bb84cf9f0",
+  "text": "まっか",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ }
+}

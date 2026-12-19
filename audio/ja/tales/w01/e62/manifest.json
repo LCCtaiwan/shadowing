@@ -292,5 +292,47 @@
   "text": "おす",
   "voice": "Schedar",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "416757e752cbe75e",
+  "text": "と言って、うさぎと猿と鹿と熊をまわりにぐるりに並ばせて、自分がまんなかに座って、おむすびを分けてみんなで食べました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "91bc55ceaa5799ee",
+  "text": "しばらくすると金太郎は、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:胸": {
+  "file": "v-883080e3975b.mp3",
+  "hash": "3530761bc6a6bbdd",
+  "text": "むね",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:振る": {
+  "file": "v-8555f5c408d7.mp3",
+  "hash": "3aca8c34b515895f",
+  "text": "ふる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:口々に": {
+  "file": "v-0fb91196f610.mp3",
+  "hash": "4308a25b064f3799",
+  "text": "くちぐちに",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "ja:vocab:もむ": {
+  "file": "v-306609a87dd7.mp3",
+  "hash": "af8d541b1dd9c09d",
+  "text": "もむ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-tts"
  }
 }

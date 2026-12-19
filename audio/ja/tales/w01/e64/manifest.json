@@ -1,0 +1,121 @@
+{
+ "recap": {
+  "file": "recap.mp3",
+  "hash": "ac8250ffef81be2b",
+  "text": "金太郎の力におどろいたきこりは、金太郎のうちまでついて来て、腕ずもうを取りました。",
+  "voice": "Schedar",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-01": {
+  "file": "s1-01.mp3",
+  "hash": "0fdd5ae57647940e",
+  "text": "それから改めて座りなおして、山うばに向かって、ていねいにおじぎをして、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-02": {
+  "file": "s1-02.mp3",
+  "hash": "4ba2296a57ec2283",
+  "text": "「どうも、だしぬけに失礼しました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-03": {
+  "file": "s1-03.mp3",
+  "hash": "e5286228c8f96229",
+  "text": "じつはさっきぼっちゃんが、谷川のそばで大きな杉の木を押し倒したところを見て、おどろいてここまでついて来たのです。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-05": {
+  "file": "s1-05.mp3",
+  "hash": "547d6e801f2f24f1",
+  "text": "こう言って、こんどは金太郎に向かって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-06": {
+  "file": "s1-06.mp3",
+  "hash": "bd2a896eea3e7b6f",
+  "text": "「どうだね、坊やはみやこへ出てお侍にならないかい。」と言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-07": {
+  "file": "s1-07.mp3",
+  "hash": "7b287d898aebf3e2",
+  "text": "金太郎は目をくりくりさせて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.1-flash-tts-preview"
+ },
+ "s1-08": {
+  "file": "s1-08.mp3",
+  "hash": "e87da5a1f8268431",
+  "text": "「ああ、お侍になれるといいなあ。」と言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-02": {
+  "file": "s2-02.mp3",
+  "hash": "558f83d0d072bb7c",
+  "text": "「じつはこの子の亡くなりました父も、坂田というりっぱなうじを持った侍でございました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-04": {
+  "file": "s1-04.mp3",
+  "hash": "8cdd9880c0ca1ab3",
+  "text": "今また腕ずもうを取って、いよいよ大力なのにおどろきました。どうしてこの子は今にえらい勇士になりますよ。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-03": {
+  "file": "s2-03.mp3",
+  "hash": "4b5c1c98a2d361b7",
+  "text": "わけがございましてこのとおり山の中にうもれておりますものの、よいつてさえあれば、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-04": {
+  "file": "s2-04.mp3",
+  "hash": "2c60acc054874f0d",
+  "text": "いつかみやこへ出して侍にして、家の名をつがせてやりたいと思っておりました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-05": {
+  "file": "s2-05.mp3",
+  "hash": "effedb3fad405078",
+  "text": "そういうことでしたら、このとおりのわんぱくものでございますが、どうぞよろしくお願い申します。」",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-09": {
+  "file": "s1-09.mp3",
+  "hash": "bbc09ad2c6daa75d",
+  "text": "このきこりと見せたのはじつはうすいのさだみつといって、その時分にほんいちのえらい大将で名高いみなもとのらいこうの家来でした。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s1-10": {
+  "file": "s1-10.mp3",
+  "hash": "ba44f04c85c1af83",
+  "text": "そして御主人から強い侍をさがして来いという仰せを受けて、こんなふうをしてにほんのくにじゅうをあちこちと歩きまわっているのでした。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-01": {
+  "file": "s2-01.mp3",
+  "hash": "7740beb7f21e214f",
+  "text": "山うばもそう聞くと、たいそう喜んで、",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-12": {
+  "file": "s2-12.mp3",
+  "hash": "b2722d77fa493c63",
+  "text": "「みんな仲よく遊んでおくれ。」と言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-2.5-flash-preview-tts"
+ }
+}
