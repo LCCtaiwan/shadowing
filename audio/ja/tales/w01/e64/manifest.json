@@ -117,5 +117,306 @@
   "text": "「みんな仲よく遊んでおくれ。」と言いました。",
   "voice": "Sulafat",
   "model": "gemini-2.5-flash-preview-tts"
+ },
+ "s2-06": {
+  "file": "s2-06.mp3",
+  "hash": "d0b707f2b1b77865",
+  "text": "とさもうれしそうに言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-07": {
+  "file": "s2-07.mp3",
+  "hash": "a4e53f16935e55f5",
+  "text": "金太郎はそばで二人の話を聞いて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-08": {
+  "file": "s2-08.mp3",
+  "hash": "5a8adb08b13592fb",
+  "text": "「うれしいな、うれしいな。おれはお侍になるのだ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-09": {
+  "file": "s2-09.mp3",
+  "hash": "a1462f26027334f3",
+  "text": "と言って、小踊りをしていました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-10": {
+  "file": "s2-10.mp3",
+  "hash": "b28dce64b1d95eaf",
+  "text": "金太郎がいよいようすいのさだみつに連れられてみやこへ上るということを聞いて、熊も鹿も猿もうさぎもみんな連れ立ってお別れを言いに来ました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-11": {
+  "file": "s2-11.mp3",
+  "hash": "91089bb5987dadec",
+  "text": "金太郎はみんなの頭を代わりばんこになでてやって、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-13": {
+  "file": "s2-13.mp3",
+  "hash": "d149bd1847ad463b",
+  "text": "みんなは、「金太郎さんがいなくなってさびしいなあ。早くえらい大将になって、また顔を見せて下さい。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-14": {
+  "file": "s2-14.mp3",
+  "hash": "b0603b940dd5958f",
+  "text": "と言って、名残惜しそうに帰っていきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-15": {
+  "file": "s2-15.mp3",
+  "hash": "3406f4dd00f9612f",
+  "text": "金太郎はおかあさんの前に手をついて、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s2-16": {
+  "file": "s2-16.mp3",
+  "hash": "2214d2ccd65ad617",
+  "text": "「おかあさん、では行ってまいります。」と言いました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-04": {
+  "file": "s3-04.mp3",
+  "hash": "2397a6f66bb6532b",
+  "text": "と、金太郎をらいこうのお目にかけました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-06": {
+  "file": "s3-06.mp3",
+  "hash": "a0df16cebe1534e6",
+  "text": "とらいこうは言いながら、金太郎の頭をさすりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-07": {
+  "file": "s3-07.mp3",
+  "hash": "c84c9ea20a009771",
+  "text": "「だが金太郎という名は侍にはおかしい。父親が坂田というのなら、今からさかたのきんときと名乗るがいい。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-08": {
+  "file": "s3-08.mp3",
+  "hash": "1a3dbf2f316fe095",
+  "text": "そこで金太郎はさかたのきんときと名乗って、らいこうの家来になりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-09": {
+  "file": "s3-09.mp3",
+  "hash": "9ed978c862987fc7",
+  "text": "そして大きくなると、えらいお侍になって、わたなべのつな、うらべのすえたけ、うすいのさだみつといっしょに、らいこうのし天王と呼ばれるようになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "g1-ex1": {
+  "file": "g1-ex1.mp3",
+  "hash": "e1f2ded0abc497bd",
+  "text": "時間さえあれば、毎日でも行きたいです。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "s3-05": {
+  "file": "s3-05.mp3",
+  "hash": "5c8bf55b2d7efc5b",
+  "text": "「ほう、これはめずらしい、強そうな子供だ。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g1-ex2": {
+  "file": "g1-ex2.mp3",
+  "hash": "895f7cfde3e11e2b",
+  "text": "この薬を飲みさえすれば、すぐよくなります。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s2-17": {
+  "file": "s2-17.mp3",
+  "hash": "bb9d3b906e1a2395",
+  "text": "そして、貞光のあとについて、とくいらしく出ていきました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-01": {
+  "file": "s3-01.mp3",
+  "hash": "e7970f9544904d35",
+  "text": "それからいくにちもいくにちもかかって、貞光は金太郎を連れてみやこへ帰りました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-02": {
+  "file": "s3-02.mp3",
+  "hash": "a3d29d3c6f6d65d8",
+  "text": "そしてらいこうのおやしきへ行って、",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex1": {
+  "file": "g2-ex1.mp3",
+  "hash": "40e5d5995711cef4",
+  "text": "にほん語が少し話せるようになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "g2-ex2": {
+  "file": "g2-ex2.mp3",
+  "hash": "05540f52c1a193f0",
+  "text": "毎朝早く起きるようになりました。",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:受ける": {
+  "file": "v-6bde5bfa158c.mp3",
+  "hash": "55a3ed16de68dcf5",
+  "text": "うける",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:亡くなる": {
+  "file": "v-afd00f1969f7.mp3",
+  "hash": "3c87ec9e8a6a8696",
+  "text": "なくなる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:腕白": {
+  "file": "v-502c5aba7b86.mp3",
+  "hash": "62a31e3e43433972",
+  "text": "わんぱく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:別れ": {
+  "file": "v-1e1233a18fa0.mp3",
+  "hash": "0837c0eee4d28ca4",
+  "text": "わかれ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:なでる": {
+  "file": "v-44684d5a9d06.mp3",
+  "hash": "3916b53e8712ce9f",
+  "text": "なでる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:仲よく": {
+  "file": "v-14ed8a20addd.mp3",
+  "hash": "d2a9c557ccce9396",
+  "text": "なかよく",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:さびしい": {
+  "file": "v-958098cb0362.mp3",
+  "hash": "2761da9f114fc069",
+  "text": "さびしい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:名残惜しい": {
+  "file": "v-823257da7e2f.mp3",
+  "hash": "0080996da82921d0",
+  "text": "なごりおしい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:幾日": {
+  "file": "v-72c81d16b463.mp3",
+  "hash": "57ec20f8bf4cd972",
+  "text": "いくにち",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:めずらしい": {
+  "file": "v-89bc984ee7c6.mp3",
+  "hash": "b0adf241cadd4ed4",
+  "text": "めずらしい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:名乗る": {
+  "file": "v-58b5e85a1766.mp3",
+  "hash": "87a92ae73ca9e8db",
+  "text": "なのる",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "s3-03": {
+  "file": "s3-03.mp3",
+  "hash": "214c2995468e8d7e",
+  "text": "「足柄山の奥で、こんな子供を見つけてまいりました。」",
+  "voice": "Sulafat",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:改めて": {
+  "file": "v-7e92d1b6fc59.mp3",
+  "hash": "3f0e60fcce5066de",
+  "text": "あらためて",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:おじぎ": {
+  "file": "v-7425a7fbfebb.mp3",
+  "hash": "a54c0614aee00713",
+  "text": "おじぎ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:失礼": {
+  "file": "v-04d0f27cf450.mp3",
+  "hash": "733dfbada3babe3c",
+  "text": "しつれい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:勇士": {
+  "file": "v-d29091fd594b.mp3",
+  "hash": "b8ae9454203ac68f",
+  "text": "ゆうし",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:都": {
+  "file": "v-1e0276f864c2.mp3",
+  "hash": "9a92bde90e389807",
+  "text": "みやこ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:侍": {
+  "file": "v-48edabc21917.mp3",
+  "hash": "a9630751cc2d4272",
+  "text": "さむらい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:名高い": {
+  "file": "v-25951407bfc7.mp3",
+  "hash": "f63cc9743947d81c",
+  "text": "なだかい",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
+ },
+ "ja:vocab:仰せ": {
+  "file": "v-cfdcd93ce4d5.mp3",
+  "hash": "dbf77442193abaa2",
+  "text": "おおせ",
+  "voice": "Schedar",
+  "model": "gemini-3.8-flash-lite-tts"
  }
 }
